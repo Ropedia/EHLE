@@ -1,0 +1,6 @@
+/* Blog is no longer embedded. Two entry points remain: the nav "Blog" button and the green bar. */
+#blog-section{position:fixed;left:0;bottom:0;z-index:60;margin:0;background:none;pointer-events:none}
+#blog-handle{display:block;padding:0 0 28px;border:0;background:none;cursor:pointer;pointer-events:auto}
+#blog-handle span{position:relative;display:block;width:50vw;height:5px;background:var(--lime,#a6fc85);box-shadow:0 0 14px #a6fc8555;transition:background .3s,box-shadow .3s}
+#blog-handle:hover span,#blog-handle:focus-visible span{background:#a6fc85;box-shadow:0 0 20px #a6fc8588}
+#blog-handle span::after{content:"";position:absolute;right:0;bottom:0;width:72px;height:16px;background:inherit;border-radius:2px 2px 0 0;box-shadow:inherit}

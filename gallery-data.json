@@ -1,0 +1,735 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "title": "No hands",
+      "group": "presence",
+      "examples": [
+        {
+          "id": "m2-0994",
+          "source": "Xperience-10M",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/no_hands_1_xp10m_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/no_hands_1_xp10m.mp4",
+          "poster": "assets/gallery/no_hands_1_xp10m_raw.jpg",
+          "preview": "assets/gallery/no_hands_1_xp10m_raw-preview.mp4",
+          "description": "walking down a corridor; no hand in view for the whole clip",
+          "duration": 5.05,
+          "anchor": 1.525,
+          "facesVisible": "no",
+          "needsFaceBlur": "no (Xperience-10M)",
+          "hardStart": 0.3,
+          "hardEnd": 2.8,
+          "rawWeb": "assets/gallery/stream/m2-0994-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/m2-0994-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/no_hands_1_xp10m.jpg",
+          "filmVideo": "assets/gallery/stream/m2-0994-annotated.mp4"
+        },
+        {
+          "id": "g2-0320",
+          "source": "Ropedia internal (gen2v2)",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/no_hands_2_internal_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/no_hands_2_internal.mp4",
+          "poster": "assets/gallery/no_hands_2_internal_raw.jpg",
+          "preview": "assets/gallery/no_hands_2_internal_raw-preview.mp4",
+          "description": "the wearer's shadow on the wall, but no real hand in view",
+          "duration": 5.05,
+          "anchor": 2.5,
+          "facesVisible": "no",
+          "needsFaceBlur": "no",
+          "hardStart": 1.25,
+          "hardEnd": 3.8,
+          "rawWeb": "assets/gallery/stream/g2-0320-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/g2-0320-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/no_hands_2_internal.jpg",
+          "filmVideo": "assets/gallery/stream/g2-0320-annotated.mp4"
+        }
+      ],
+      "comparison": {
+        "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/01_no_hands_genrobot_b483_grid.mp4",
+        "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/01_no_hands_genrobot_b483_vs_egohand.mp4",
+        "opponent": "NVIDIA EgoHand",
+        "source": "GenRobot",
+        "id": "b483",
+        "description": "Only forearms and legs, no hands: Perceptron and NVIDIA draw phantom hands; ours draws nothing.",
+        "poster": "assets/gallery/comparison-01.jpg",
+        "gridWeb": "assets/gallery/stream/comparison-1-grid.mp4",
+        "pairWeb": "assets/gallery/stream/comparison-1-pair.mp4",
+        "panels": {
+          "ours": "assets/gallery/panels/comparison-01-ours.mp4",
+          "perceptron": "assets/gallery/panels/comparison-01-perceptron.mp4",
+          "egohand": "assets/gallery/panels/comparison-01-egohand.mp4",
+          "gt": "assets/gallery/panels/comparison-01-gt.mp4"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "title": "One wearer hand",
+      "group": "presence",
+      "examples": [
+        {
+          "id": "m1-052",
+          "source": "Xperience-10M",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/one_wearer_hand_1_xp10m_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/one_wearer_hand_1_xp10m.mp4",
+          "poster": "assets/gallery/one_wearer_hand_1_xp10m_raw.jpg",
+          "preview": "assets/gallery/one_wearer_hand_1_xp10m_raw-preview.mp4",
+          "description": "only the right hand in view while writing / sorting",
+          "duration": 5.05,
+          "anchor": 2.5,
+          "facesVisible": "no",
+          "needsFaceBlur": "no (Xperience-10M)",
+          "hardStart": 0.0,
+          "hardEnd": 5.05,
+          "rawWeb": "assets/gallery/stream/m1-052-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/m1-052-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/one_wearer_hand_1_xp10m.jpg",
+          "filmVideo": "assets/gallery/stream/m1-052-annotated.mp4"
+        },
+        {
+          "id": "g2-0165",
+          "source": "Ropedia internal (gen2v2)",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/one_wearer_hand_2_internal_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/one_wearer_hand_2_internal.mp4",
+          "poster": "assets/gallery/one_wearer_hand_2_internal_raw.jpg",
+          "preview": "assets/gallery/one_wearer_hand_2_internal_raw-preview.mp4",
+          "description": "right hand only, holding a glass",
+          "duration": 5.05,
+          "anchor": 2.5,
+          "facesVisible": "no",
+          "needsFaceBlur": "no",
+          "hardStart": 1.25,
+          "hardEnd": 3.8,
+          "rawWeb": "assets/gallery/stream/g2-0165-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/g2-0165-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/one_wearer_hand_2_internal.jpg",
+          "filmVideo": "assets/gallery/stream/g2-0165-annotated.mp4"
+        }
+      ],
+      "comparison": {
+        "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/02_one_hand_xperience10m_b660_grid.mp4",
+        "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/02_one_hand_xperience10m_b660_vs_perceptron.mp4",
+        "opponent": "Perceptron",
+        "source": "Xperience-10M",
+        "id": "b660",
+        "description": "One wearer hand: Perceptron and NVIDIA add a second hand on the person to the right.",
+        "poster": "assets/gallery/comparison-02.jpg",
+        "gridWeb": "assets/gallery/stream/comparison-2-grid.mp4",
+        "pairWeb": "assets/gallery/stream/comparison-2-pair.mp4",
+        "panels": {
+          "ours": "assets/gallery/panels/comparison-02-ours.mp4",
+          "perceptron": "assets/gallery/panels/comparison-02-perceptron.mp4",
+          "egohand": "assets/gallery/panels/comparison-02-egohand.mp4",
+          "gt": "assets/gallery/panels/comparison-02-gt.mp4"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "title": "Bystander hands",
+      "group": "presence",
+      "examples": [
+        {
+          "id": "m2-0183",
+          "source": "Xperience-10M",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/other_peoples_hands_1_xp10m_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/other_peoples_hands_1_xp10m.mp4",
+          "poster": "assets/gallery/other_peoples_hands_1_xp10m_raw.jpg",
+          "preview": "assets/gallery/other_peoples_hands_1_xp10m_raw-preview.mp4",
+          "description": "group table work; another person's hand reaches into view",
+          "duration": 5.05,
+          "anchor": 2.7,
+          "facesVisible": "yes",
+          "needsFaceBlur": "no (Xperience-10M)",
+          "hardStart": 2.4,
+          "hardEnd": 3.05,
+          "rawWeb": "assets/gallery/stream/m2-0183-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/m2-0183-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/other_peoples_hands_1_xp10m.jpg",
+          "filmVideo": "assets/gallery/stream/m2-0183-annotated.mp4"
+        }
+      ],
+      "comparison": {
+        "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/03_bystander_xperience10m_b511_grid.mp4",
+        "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/03_bystander_xperience10m_b511_vs_perceptron.mp4",
+        "opponent": "Perceptron",
+        "source": "Xperience-10M",
+        "id": "b511",
+        "description": "Wearer's hands out of view, a person in front: Perceptron and the old (April) labels mark that person's hands, NVIDIA draws phantoms; ours draws nothing.",
+        "poster": "assets/gallery/comparison-03.jpg",
+        "gridWeb": "assets/gallery/stream/comparison-3-grid.mp4",
+        "pairWeb": "assets/gallery/stream/comparison-3-pair.mp4",
+        "panels": {
+          "ours": "assets/gallery/panels/comparison-03-ours.mp4",
+          "perceptron": "assets/gallery/panels/comparison-03-perceptron.mp4",
+          "egohand": "assets/gallery/panels/comparison-03-egohand.mp4",
+          "gt": "assets/gallery/panels/comparison-03-gt.mp4"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "title": "Hand-like distractors",
+      "group": "presence",
+      "examples": [
+        {
+          "id": "m2-0657",
+          "source": "Xperience-10M",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/hand_look_alike_1_xp10m_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/hand_look_alike_1_xp10m.mp4",
+          "poster": "assets/gallery/hand_look_alike_1_xp10m_raw.jpg",
+          "preview": "assets/gallery/hand_look_alike_1_xp10m_raw-preview.mp4",
+          "description": "the wearer's bare feet next to the working hand (marked 'Not a hand')",
+          "duration": 5.05,
+          "anchor": 2.325,
+          "facesVisible": "no",
+          "needsFaceBlur": "no (Xperience-10M)",
+          "hardStart": 2.15,
+          "hardEnd": 2.55,
+          "rawWeb": "assets/gallery/stream/m2-0657-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/m2-0657-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/hand_look_alike_1_xp10m.jpg",
+          "filmVideo": "assets/gallery/stream/m2-0657-annotated.mp4"
+        }
+      ],
+      "comparison": {
+        "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/04_distractor_genrobot_b714_grid.mp4",
+        "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/04_distractor_genrobot_b714_vs_egohand.mp4",
+        "opponent": "NVIDIA EgoHand",
+        "source": "GenRobot",
+        "id": "b714",
+        "description": "Perceptron, NVIDIA and the dataset labels all mark the wearer's foot (sandal) as a right hand; ours marks only the real hand.",
+        "poster": "assets/gallery/comparison-04.jpg",
+        "gridWeb": "assets/gallery/stream/comparison-4-grid.mp4",
+        "pairWeb": "assets/gallery/stream/comparison-4-pair.mp4",
+        "panels": {
+          "ours": "assets/gallery/panels/comparison-04-ours.mp4",
+          "perceptron": "assets/gallery/panels/comparison-04-perceptron.mp4",
+          "egohand": "assets/gallery/panels/comparison-04-egohand.mp4",
+          "gt": "assets/gallery/panels/comparison-04-gt.mp4"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "title": "Crossing hands",
+      "group": "visibility",
+      "examples": [
+        {
+          "id": "m2-0181",
+          "source": "Xperience-10M",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/hands_cross_1_xp10m_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/hands_cross_1_xp10m.mp4",
+          "poster": "assets/gallery/hands_cross_1_xp10m_raw.jpg",
+          "preview": "assets/gallery/hands_cross_1_xp10m_raw-preview.mp4",
+          "description": "right hand crosses over the left while cutting",
+          "duration": 5.05,
+          "anchor": 2.575,
+          "facesVisible": "no",
+          "needsFaceBlur": "no (Xperience-10M)",
+          "hardStart": 2.5,
+          "hardEnd": 2.7,
+          "rawWeb": "assets/gallery/stream/m2-0181-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/m2-0181-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/hands_cross_1_xp10m.jpg",
+          "filmVideo": "assets/gallery/stream/m2-0181-annotated.mp4"
+        },
+        {
+          "id": "g2-0594",
+          "source": "Ropedia internal (gen2v2)",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/hands_cross_2_internal_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/hands_cross_2_internal.mp4",
+          "poster": "assets/gallery/hands_cross_2_internal_raw.jpg",
+          "preview": "assets/gallery/hands_cross_2_internal_raw-preview.mp4",
+          "description": "hands swap sides while working",
+          "duration": 5.05,
+          "anchor": 2.5,
+          "facesVisible": "no",
+          "needsFaceBlur": "no",
+          "hardStart": 1.25,
+          "hardEnd": 3.8,
+          "rawWeb": "assets/gallery/stream/g2-0594-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/g2-0594-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/hands_cross_2_internal.jpg",
+          "filmVideo": "assets/gallery/stream/g2-0594-annotated.mp4"
+        }
+      ],
+      "comparison": {
+        "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/05_crossing_genrobot_b317_grid.mp4",
+        "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/05_crossing_genrobot_b317_vs_perceptron.mp4",
+        "opponent": "Perceptron",
+        "source": "GenRobot",
+        "id": "b317",
+        "description": "The wearer's arms cross: Perceptron and NVIDIA swap left and right; ours keeps the sides.",
+        "poster": "assets/gallery/comparison-05.jpg",
+        "gridWeb": "assets/gallery/stream/comparison-5-grid.mp4",
+        "pairWeb": "assets/gallery/stream/comparison-5-pair.mp4",
+        "panels": {
+          "ours": "assets/gallery/panels/comparison-05-ours.mp4",
+          "perceptron": "assets/gallery/panels/comparison-05-perceptron.mp4",
+          "egohand": "assets/gallery/panels/comparison-05-egohand.mp4",
+          "gt": "assets/gallery/panels/comparison-05-gt.mp4"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "title": "Hand–hand overlap",
+      "group": "visibility",
+      "examples": [
+        {
+          "id": "m1-051",
+          "source": "Xperience-10M",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/hand_hides_hand_1_xp10m_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/hand_hides_hand_1_xp10m.mp4",
+          "poster": "assets/gallery/hand_hides_hand_1_xp10m_raw.jpg",
+          "preview": "assets/gallery/hand_hides_hand_1_xp10m_raw-preview.mp4",
+          "description": "one hand covers the other",
+          "duration": 5.05,
+          "anchor": 2.5,
+          "facesVisible": "no",
+          "needsFaceBlur": "no (Xperience-10M)",
+          "hardStart": 2.35,
+          "hardEnd": 2.7,
+          "rawWeb": "assets/gallery/stream/m1-051-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/m1-051-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/hand_hides_hand_1_xp10m.jpg",
+          "filmVideo": "assets/gallery/stream/m1-051-annotated.mp4"
+        },
+        {
+          "id": "g2-0827",
+          "source": "Ropedia internal (gen2v2)",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/hand_hides_hand_2_internal_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/hand_hides_hand_2_internal.mp4",
+          "poster": "assets/gallery/hand_hides_hand_2_internal_raw.jpg",
+          "preview": "assets/gallery/hand_hides_hand_2_internal_raw-preview.mp4",
+          "description": "left hand on top of the right",
+          "duration": 5.05,
+          "anchor": 2.5,
+          "facesVisible": "no",
+          "needsFaceBlur": "no",
+          "hardStart": 1.25,
+          "hardEnd": 3.8,
+          "rawWeb": "assets/gallery/stream/g2-0827-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/g2-0827-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/hand_hides_hand_2_internal.jpg",
+          "filmVideo": "assets/gallery/stream/g2-0827-annotated.mp4"
+        }
+      ],
+      "comparison": {
+        "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/06_overlap_xperience10m_b707_grid.mp4",
+        "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/06_overlap_xperience10m_b707_vs_egohand.mp4",
+        "opponent": "NVIDIA EgoHand",
+        "source": "Xperience-10M",
+        "id": "b707",
+        "description": "Hands overlap on the desk: NVIDIA adds a hand on the person behind the desk; ours keeps the two wearer hands.",
+        "poster": "assets/gallery/comparison-06.jpg",
+        "gridWeb": "assets/gallery/stream/comparison-6-grid.mp4",
+        "pairWeb": "assets/gallery/stream/comparison-6-pair.mp4",
+        "panels": {
+          "ours": "assets/gallery/panels/comparison-06-ours.mp4",
+          "perceptron": "assets/gallery/panels/comparison-06-perceptron.mp4",
+          "egohand": "assets/gallery/panels/comparison-06-egohand.mp4",
+          "gt": "assets/gallery/panels/comparison-06-gt.mp4"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "title": "Object occlusion",
+      "group": "visibility",
+      "examples": [
+        {
+          "id": "m2-0158",
+          "source": "Xperience-10M",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/object_hides_hand_1_xp10m_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/object_hides_hand_1_xp10m.mp4",
+          "poster": "assets/gallery/object_hides_hand_1_xp10m_raw.jpg",
+          "preview": "assets/gallery/object_hides_hand_1_xp10m_raw-preview.mp4",
+          "description": "a cup covers most of the left hand",
+          "duration": 5.05,
+          "anchor": 2.45,
+          "facesVisible": "yes",
+          "needsFaceBlur": "no (Xperience-10M)",
+          "hardStart": 2.35,
+          "hardEnd": 2.6,
+          "rawWeb": "assets/gallery/stream/m2-0158-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/m2-0158-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/object_hides_hand_1_xp10m.jpg",
+          "filmVideo": "assets/gallery/stream/m2-0158-annotated.mp4"
+        },
+        {
+          "id": "g2-0363",
+          "source": "Ropedia internal (gen2v2)",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/object_hides_hand_2_internal_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/object_hides_hand_2_internal.mp4",
+          "poster": "assets/gallery/object_hides_hand_2_internal_raw.jpg",
+          "preview": "assets/gallery/object_hides_hand_2_internal_raw-preview.mp4",
+          "description": "hanging laundry; clothes cover the hands",
+          "duration": 5.05,
+          "anchor": 2.5,
+          "facesVisible": "no",
+          "needsFaceBlur": "no",
+          "hardStart": 1.25,
+          "hardEnd": 3.8,
+          "rawWeb": "assets/gallery/stream/g2-0363-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/g2-0363-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/object_hides_hand_2_internal.jpg",
+          "filmVideo": "assets/gallery/stream/g2-0363-annotated.mp4"
+        }
+      ],
+      "comparison": {
+        "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/07_occlusion_lightwheel_b499_grid.mp4",
+        "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/07_occlusion_lightwheel_b499_vs_perceptron.mp4",
+        "opponent": "Perceptron",
+        "source": "Lightwheel",
+        "id": "b499",
+        "description": "Hands work inside a pile of clothes: Perceptron loses both hands for long stretches; ours keeps both.",
+        "poster": "assets/gallery/comparison-07.jpg",
+        "gridWeb": "assets/gallery/stream/comparison-7-grid.mp4",
+        "pairWeb": "assets/gallery/stream/comparison-7-pair.mp4",
+        "panels": {
+          "ours": "assets/gallery/panels/comparison-07-ours.mp4",
+          "perceptron": "assets/gallery/panels/comparison-07-perceptron.mp4",
+          "egohand": "assets/gallery/panels/comparison-07-egohand.mp4",
+          "gt": "assets/gallery/panels/comparison-07-gt.mp4"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "title": "Frame boundary",
+      "group": "visibility",
+      "examples": [
+        {
+          "id": "m1-037",
+          "source": "Xperience-10M",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/frame_boundary_1_xp10m_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/frame_boundary_1_xp10m.mp4",
+          "poster": "assets/gallery/frame_boundary_1_xp10m_raw.jpg",
+          "preview": "assets/gallery/frame_boundary_1_xp10m_raw-preview.mp4",
+          "description": "a hand cut by the picture edge, entering / leaving",
+          "duration": 5.05,
+          "anchor": 2.55,
+          "facesVisible": "yes",
+          "needsFaceBlur": "no (Xperience-10M)",
+          "hardStart": 2.25,
+          "hardEnd": 2.9,
+          "rawWeb": "assets/gallery/stream/m1-037-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/m1-037-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/frame_boundary_1_xp10m.jpg",
+          "filmVideo": "assets/gallery/stream/m1-037-annotated.mp4"
+        },
+        {
+          "id": "g2-0281",
+          "source": "Ropedia internal (gen2v2)",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/frame_boundary_2_internal_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/frame_boundary_2_internal.mp4",
+          "poster": "assets/gallery/frame_boundary_2_internal_raw.jpg",
+          "preview": "assets/gallery/frame_boundary_2_internal_raw-preview.mp4",
+          "description": "right hand cut by the right edge",
+          "duration": 5.05,
+          "anchor": 2.5,
+          "facesVisible": "no",
+          "needsFaceBlur": "no",
+          "hardStart": 1.25,
+          "hardEnd": 3.8,
+          "rawWeb": "assets/gallery/stream/g2-0281-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/g2-0281-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/frame_boundary_2_internal.jpg",
+          "filmVideo": "assets/gallery/stream/g2-0281-annotated.mp4"
+        }
+      ],
+      "comparison": {
+        "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/08_frame_edge_genrobot_b040_grid.mp4",
+        "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/08_frame_edge_genrobot_b040_vs_perceptron.mp4",
+        "opponent": "Perceptron",
+        "source": "GenRobot",
+        "id": "b040",
+        "description": "Hands leave the picture and the camera looks down: Perceptron draws two large hands on the wearer's legs, NVIDIA adds hands at the edges; ours draws nothing there.",
+        "poster": "assets/gallery/comparison-08.jpg",
+        "gridWeb": "assets/gallery/stream/comparison-8-grid.mp4",
+        "pairWeb": "assets/gallery/stream/comparison-8-pair.mp4",
+        "panels": {
+          "ours": "assets/gallery/panels/comparison-08-ours.mp4",
+          "perceptron": "assets/gallery/panels/comparison-08-perceptron.mp4",
+          "egohand": "assets/gallery/panels/comparison-08-egohand.mp4",
+          "gt": "assets/gallery/panels/comparison-08-gt.mp4"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "title": "Small hands",
+      "group": "visibility",
+      "examples": [
+        {
+          "id": "m2-0148",
+          "source": "Xperience-10M",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/small_hands_1_xp10m_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/small_hands_1_xp10m.mp4",
+          "poster": "assets/gallery/small_hands_1_xp10m_raw.jpg",
+          "preview": "assets/gallery/small_hands_1_xp10m_raw-preview.mp4",
+          "description": "small, far hands (box <= 6 % of image height)",
+          "duration": 5.05,
+          "anchor": 2.475,
+          "facesVisible": "yes",
+          "needsFaceBlur": "no (Xperience-10M)",
+          "hardStart": 2.35,
+          "hardEnd": 2.65,
+          "rawWeb": "assets/gallery/stream/m2-0148-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/m2-0148-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/small_hands_1_xp10m.jpg",
+          "filmVideo": "assets/gallery/stream/m2-0148-annotated.mp4"
+        }
+      ],
+      "comparison": {
+        "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/09_small_hands_lightwheel_b799_grid.mp4",
+        "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/09_small_hands_lightwheel_b799_vs_egohand.mp4",
+        "opponent": "NVIDIA EgoHand",
+        "source": "Lightwheel",
+        "id": "b799",
+        "description": "Small hands holding a basket: NVIDIA merges the two hands into one oversized hand; ours keeps two small hands.",
+        "poster": "assets/gallery/comparison-09.jpg",
+        "gridWeb": "assets/gallery/stream/comparison-9-grid.mp4",
+        "pairWeb": "assets/gallery/stream/comparison-9-pair.mp4",
+        "panels": {
+          "ours": "assets/gallery/panels/comparison-09-ours.mp4",
+          "perceptron": "assets/gallery/panels/comparison-09-perceptron.mp4",
+          "egohand": "assets/gallery/panels/comparison-09-egohand.mp4",
+          "gt": "assets/gallery/panels/comparison-09-gt.mp4"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "title": "Gloves",
+      "group": "appearance",
+      "examples": [
+        {
+          "id": "m2-0690",
+          "source": "Xperience-10M",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/gloves_1_xp10m_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/gloves_1_xp10m.mp4",
+          "poster": "assets/gallery/gloves_1_xp10m_raw.jpg",
+          "preview": "assets/gallery/gloves_1_xp10m_raw-preview.mp4",
+          "description": "yellow rubber glove on the left hand",
+          "duration": 5.05,
+          "anchor": 2.425,
+          "facesVisible": "no",
+          "needsFaceBlur": "no (Xperience-10M)",
+          "hardStart": 2.15,
+          "hardEnd": 2.75,
+          "rawWeb": "assets/gallery/stream/m2-0690-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/m2-0690-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/gloves_1_xp10m.jpg",
+          "filmVideo": "assets/gallery/stream/m2-0690-annotated.mp4"
+        }
+      ],
+      "comparison": {
+        "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/10_gloves_genrobot_b709_grid.mp4",
+        "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/10_gloves_genrobot_b709_vs_egohand.mp4",
+        "opponent": "NVIDIA EgoHand",
+        "source": "GenRobot",
+        "id": "b709",
+        "description": "Cut-resistant gloves: NVIDIA puts hands on the scissors and the forearm, Perceptron drops the left glove at times.",
+        "poster": "assets/gallery/comparison-10.jpg",
+        "gridWeb": "assets/gallery/stream/comparison-10-grid.mp4",
+        "pairWeb": "assets/gallery/stream/comparison-10-pair.mp4",
+        "panels": {
+          "ours": "assets/gallery/panels/comparison-10-ours.mp4",
+          "perceptron": "assets/gallery/panels/comparison-10-perceptron.mp4",
+          "egohand": "assets/gallery/panels/comparison-10-egohand.mp4",
+          "gt": "assets/gallery/panels/comparison-10-gt.mp4"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "title": "Low image quality",
+      "group": "appearance",
+      "examples": [
+        {
+          "id": "m1-084",
+          "source": "Xperience-10M",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/low_image_quality_1_xp10m_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/low_image_quality_1_xp10m.mp4",
+          "poster": "assets/gallery/low_image_quality_1_xp10m_raw.jpg",
+          "preview": "assets/gallery/low_image_quality_1_xp10m_raw-preview.mp4",
+          "description": "dark room (low light)",
+          "duration": 5.05,
+          "anchor": 1.975,
+          "facesVisible": "no",
+          "needsFaceBlur": "no (Xperience-10M)",
+          "hardStart": 1.0,
+          "hardEnd": 3.0,
+          "rawWeb": "assets/gallery/stream/m1-084-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/m1-084-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/low_image_quality_1_xp10m.jpg",
+          "filmVideo": "assets/gallery/stream/m1-084-annotated.mp4"
+        },
+        {
+          "id": "g2-0577",
+          "source": "Ropedia internal (gen2v2)",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/low_image_quality_2_internal_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/low_image_quality_2_internal.mp4",
+          "poster": "assets/gallery/low_image_quality_2_internal_raw.jpg",
+          "preview": "assets/gallery/low_image_quality_2_internal_raw-preview.mp4",
+          "description": "bright window behind the hands (overexposure)",
+          "duration": 5.05,
+          "anchor": 2.5,
+          "facesVisible": "no",
+          "needsFaceBlur": "no",
+          "hardStart": 1.25,
+          "hardEnd": 3.8,
+          "rawWeb": "assets/gallery/stream/g2-0577-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/g2-0577-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/low_image_quality_2_internal.jpg",
+          "filmVideo": "assets/gallery/stream/g2-0577-annotated.mp4"
+        }
+      ],
+      "comparison": {
+        "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/11_low_quality_xperience10m_b612_grid.mp4",
+        "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/11_low_quality_xperience10m_b612_vs_egohand.mp4",
+        "opponent": "NVIDIA EgoHand",
+        "source": "Xperience-10M",
+        "id": "b612",
+        "description": "Dark room: the old labels miss both hands, NVIDIA stacks both hands on top of each other.",
+        "poster": "assets/gallery/comparison-11.jpg",
+        "gridWeb": "assets/gallery/stream/comparison-11-grid.mp4",
+        "pairWeb": "assets/gallery/stream/comparison-11-pair.mp4",
+        "panels": {
+          "ours": "assets/gallery/panels/comparison-11-ours.mp4",
+          "perceptron": "assets/gallery/panels/comparison-11-perceptron.mp4",
+          "egohand": "assets/gallery/panels/comparison-11-egohand.mp4",
+          "gt": "assets/gallery/panels/comparison-11-gt.mp4"
+        }
+      }
+    },
+    {
+      "id": 12,
+      "title": "Walking",
+      "group": "motion",
+      "examples": [
+        {
+          "id": "m2-0600",
+          "source": "Xperience-10M",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/walking_1_xp10m_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/walking_1_xp10m.mp4",
+          "poster": "assets/gallery/walking_1_xp10m_raw.jpg",
+          "preview": "assets/gallery/walking_1_xp10m_raw-preview.mp4",
+          "description": "walking while carrying a board",
+          "duration": 5.05,
+          "anchor": 2.725,
+          "facesVisible": "yes",
+          "needsFaceBlur": "no (Xperience-10M)",
+          "hardStart": 2.25,
+          "hardEnd": 3.25,
+          "rawWeb": "assets/gallery/stream/m2-0600-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/m2-0600-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/walking_1_xp10m.jpg",
+          "filmVideo": "assets/gallery/stream/m2-0600-annotated.mp4"
+        },
+        {
+          "id": "g2-0157",
+          "source": "Ropedia internal (gen2v2)",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/walking_2_internal_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/walking_2_internal.mp4",
+          "poster": "assets/gallery/walking_2_internal_raw.jpg",
+          "preview": "assets/gallery/walking_2_internal_raw-preview.mp4",
+          "description": "walking while carrying a stool",
+          "duration": 5.05,
+          "anchor": 2.5,
+          "facesVisible": "no",
+          "needsFaceBlur": "no",
+          "hardStart": 1.25,
+          "hardEnd": 3.8,
+          "rawWeb": "assets/gallery/stream/g2-0157-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/g2-0157-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/walking_2_internal.jpg",
+          "filmVideo": "assets/gallery/stream/g2-0157-annotated.mp4"
+        }
+      ],
+      "comparison": {
+        "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/12_walking_xperience10m_b538_grid.mp4",
+        "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/12_walking_xperience10m_b538_vs_egohand.mp4",
+        "opponent": "NVIDIA EgoHand",
+        "source": "Xperience-10M",
+        "id": "b538",
+        "description": "Walking down a corridor with the wearer's hands out of view: Perceptron marks a far person's hand, NVIDIA and the old labels draw hands on the floor; ours draws nothing.",
+        "poster": "assets/gallery/comparison-12.jpg",
+        "gridWeb": "assets/gallery/stream/comparison-12-grid.mp4",
+        "pairWeb": "assets/gallery/stream/comparison-12-pair.mp4",
+        "panels": {
+          "ours": "assets/gallery/panels/comparison-12-ours.mp4",
+          "perceptron": "assets/gallery/panels/comparison-12-perceptron.mp4",
+          "egohand": "assets/gallery/panels/comparison-12-egohand.mp4",
+          "gt": "assets/gallery/panels/comparison-12-gt.mp4"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "title": "Fast motion & blur",
+      "group": "motion",
+      "examples": [
+        {
+          "id": "m1-068",
+          "source": "Xperience-10M",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/fast_head_motion_blur_1_xp10m_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/fast_head_motion_blur_1_xp10m.mp4",
+          "poster": "assets/gallery/fast_head_motion_blur_1_xp10m_raw.jpg",
+          "preview": "assets/gallery/fast_head_motion_blur_1_xp10m_raw-preview.mp4",
+          "description": "fast head turn with motion blur",
+          "duration": 5.05,
+          "anchor": 2.325,
+          "facesVisible": "yes",
+          "needsFaceBlur": "no (Xperience-10M)",
+          "hardStart": 2.1,
+          "hardEnd": 2.6,
+          "rawWeb": "assets/gallery/stream/m1-068-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/m1-068-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/fast_head_motion_blur_1_xp10m.jpg",
+          "filmVideo": "assets/gallery/stream/m1-068-annotated.mp4"
+        },
+        {
+          "id": "g2-0064",
+          "source": "Ropedia internal (gen2v2)",
+          "raw": "assets/hand_bench_demos_1123/benchmark_examples/fast_head_motion_blur_2_internal_raw.mp4",
+          "annotated": "assets/hand_bench_demos_1123/benchmark_examples/fast_head_motion_blur_2_internal.mp4",
+          "poster": "assets/gallery/fast_head_motion_blur_2_internal_raw.jpg",
+          "preview": "assets/gallery/fast_head_motion_blur_2_internal_raw-preview.mp4",
+          "description": "fast head turn with motion blur",
+          "duration": 5.05,
+          "anchor": 2.5,
+          "facesVisible": "no",
+          "needsFaceBlur": "no",
+          "hardStart": 1.25,
+          "hardEnd": 3.8,
+          "rawWeb": "assets/gallery/stream/g2-0064-raw.mp4",
+          "annotatedWeb": "assets/gallery/stream/g2-0064-annotated.mp4",
+          "gtPoster": "assets/hand_bench_demos_1123/benchmark_examples/stills/fast_head_motion_blur_2_internal.jpg",
+          "filmVideo": "assets/gallery/stream/g2-0064-annotated.mp4"
+        }
+      ],
+      "comparison": {
+        "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/13_fast_head_blur_genrobot_b359_grid.mp4",
+        "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/13_fast_head_blur_genrobot_b359_vs_perceptron.mp4",
+        "opponent": "Perceptron",
+        "source": "GenRobot",
+        "id": "b359",
+        "description": "Fast head turn with motion blur: Perceptron draws two hands on one arm, NVIDIA draws hands off the arm.",
+        "poster": "assets/gallery/comparison-13.jpg",
+        "gridWeb": "assets/gallery/stream/comparison-13-grid.mp4",
+        "pairWeb": "assets/gallery/stream/comparison-13-pair.mp4",
+        "panels": {
+          "ours": "assets/gallery/panels/comparison-13-ours.mp4",
+          "perceptron": "assets/gallery/panels/comparison-13-perceptron.mp4",
+          "egohand": "assets/gallery/panels/comparison-13-egohand.mp4",
+          "gt": "assets/gallery/panels/comparison-13-gt.mp4"
+        }
+      }
+    }
+  ],
+  "annotationNote": "GT annotations: boxes, left/right, ownership, visibility and 21-joint hand keypoints are human-verified."
+}

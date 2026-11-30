@@ -1,0 +1,886 @@
+{
+ "groups": [
+  "by_hard_case",
+  "lightwheel",
+  "genrobot",
+  "xperience10m",
+  "egodex"
+ ],
+ "entries": [
+  {
+   "key": "by-hard-case-b483",
+   "group": "by_hard_case",
+   "dataset": "Ego Hands’ Last Exam",
+   "title": "No wearer hands",
+   "source": "GenRobot",
+   "reviewId": "b483",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/01_no_hands_genrobot_b483_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/01_no_hands_genrobot_b483_vs_egohand.mp4",
+   "description": "Only forearms and legs, no hands: Perceptron and NVIDIA draw phantom hands; ours draws nothing.",
+   "scores": {
+    "grade_ours": "5",
+    "grade_perceptron": "1.33",
+    "grade_nvidia_egohand": "1",
+    "grade_dataset_labels": "3"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/by-hard-case-b483-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/by-hard-case-b483-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/by-hard-case-b483-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/by-hard-case-b483-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/by-hard-case-b483.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/by-hard-case-b483.mp4"
+  },
+  {
+   "key": "by-hard-case-b660",
+   "group": "by_hard_case",
+   "dataset": "Ego Hands’ Last Exam",
+   "title": "One wearer hand",
+   "source": "Xperience-10M",
+   "reviewId": "b660",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/02_one_hand_xperience10m_b660_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/02_one_hand_xperience10m_b660_vs_perceptron.mp4",
+   "description": "One wearer hand: Perceptron and NVIDIA add a second hand on the person to the right.",
+   "scores": {
+    "grade_ours": "4",
+    "grade_perceptron": "1",
+    "grade_nvidia_egohand": "1.33",
+    "grade_dataset_labels": "1"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/by-hard-case-b660-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/by-hard-case-b660-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/by-hard-case-b660-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/by-hard-case-b660-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/by-hard-case-b660.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/by-hard-case-b660.mp4"
+  },
+  {
+   "key": "by-hard-case-b511",
+   "group": "by_hard_case",
+   "dataset": "Ego Hands’ Last Exam",
+   "title": "Other people's hands",
+   "source": "Xperience-10M",
+   "reviewId": "b511",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/03_bystander_xperience10m_b511_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/03_bystander_xperience10m_b511_vs_perceptron.mp4",
+   "description": "Wearer's hands out of view, a person in front: Perceptron and the old (April) labels mark that person's hands, NVIDIA draws phantoms; ours draws nothing.",
+   "scores": {
+    "grade_ours": "4.33",
+    "grade_perceptron": "1",
+    "grade_nvidia_egohand": "1",
+    "grade_dataset_labels": "1"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/by-hard-case-b511-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/by-hard-case-b511-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/by-hard-case-b511-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/by-hard-case-b511-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/by-hard-case-b511.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/by-hard-case-b511.mp4"
+  },
+  {
+   "key": "by-hard-case-b714",
+   "group": "by_hard_case",
+   "dataset": "Ego Hands’ Last Exam",
+   "title": "Hand-like distractor",
+   "source": "GenRobot",
+   "reviewId": "b714",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/04_distractor_genrobot_b714_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/04_distractor_genrobot_b714_vs_egohand.mp4",
+   "description": "Perceptron, NVIDIA and the dataset labels all mark the wearer's foot (sandal) as a right hand; ours marks only the real hand.",
+   "scores": {
+    "grade_ours": "4.33",
+    "grade_perceptron": "2.33",
+    "grade_nvidia_egohand": "2.67",
+    "grade_dataset_labels": "2.67"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/by-hard-case-b714-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/by-hard-case-b714-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/by-hard-case-b714-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/by-hard-case-b714-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/by-hard-case-b714.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/by-hard-case-b714.mp4"
+  },
+  {
+   "key": "by-hard-case-b317",
+   "group": "by_hard_case",
+   "dataset": "Ego Hands’ Last Exam",
+   "title": "Hands cross",
+   "source": "GenRobot",
+   "reviewId": "b317",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/05_crossing_genrobot_b317_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/05_crossing_genrobot_b317_vs_perceptron.mp4",
+   "description": "The wearer's arms cross: Perceptron and NVIDIA swap left and right; ours keeps the sides.",
+   "scores": {
+    "grade_ours": "3.67",
+    "grade_perceptron": "2.33",
+    "grade_nvidia_egohand": "1.67",
+    "grade_dataset_labels": "2"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/by-hard-case-b317-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/by-hard-case-b317-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/by-hard-case-b317-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/by-hard-case-b317-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/by-hard-case-b317.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/by-hard-case-b317.mp4"
+  },
+  {
+   "key": "by-hard-case-b707",
+   "group": "by_hard_case",
+   "dataset": "Ego Hands’ Last Exam",
+   "title": "Hands overlap",
+   "source": "Xperience-10M",
+   "reviewId": "b707",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/06_overlap_xperience10m_b707_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/06_overlap_xperience10m_b707_vs_egohand.mp4",
+   "description": "Hands overlap on the desk: NVIDIA adds a hand on the person behind the desk; ours keeps the two wearer hands.",
+   "scores": {
+    "grade_ours": "3.67",
+    "grade_perceptron": "1.67",
+    "grade_nvidia_egohand": "1.33",
+    "grade_dataset_labels": "1.33"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/by-hard-case-b707-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/by-hard-case-b707-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/by-hard-case-b707-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/by-hard-case-b707-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/by-hard-case-b707.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/by-hard-case-b707.mp4"
+  },
+  {
+   "key": "by-hard-case-b499",
+   "group": "by_hard_case",
+   "dataset": "Ego Hands’ Last Exam",
+   "title": "Hand hidden by object",
+   "source": "Lightwheel",
+   "reviewId": "b499",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/07_occlusion_lightwheel_b499_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/07_occlusion_lightwheel_b499_vs_perceptron.mp4",
+   "description": "Hands work inside a pile of clothes: Perceptron loses both hands for long stretches; ours keeps both.",
+   "scores": {
+    "grade_ours": "5",
+    "grade_perceptron": "2.33",
+    "grade_nvidia_egohand": "2.67",
+    "grade_dataset_labels": "3.33"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/by-hard-case-b499-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/by-hard-case-b499-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/by-hard-case-b499-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/by-hard-case-b499-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/by-hard-case-b499.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/by-hard-case-b499.mp4"
+  },
+  {
+   "key": "by-hard-case-b040",
+   "group": "by_hard_case",
+   "dataset": "Ego Hands’ Last Exam",
+   "title": "Hand at picture edge",
+   "source": "GenRobot",
+   "reviewId": "b040",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/08_frame_edge_genrobot_b040_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/08_frame_edge_genrobot_b040_vs_perceptron.mp4",
+   "description": "Hands leave the picture and the camera looks down: Perceptron draws two large hands on the wearer's legs, NVIDIA adds hands at the edges; ours draws nothing there.",
+   "scores": {
+    "grade_ours": "3.67",
+    "grade_perceptron": "1.67",
+    "grade_nvidia_egohand": "1",
+    "grade_dataset_labels": "1.67"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/by-hard-case-b040-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/by-hard-case-b040-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/by-hard-case-b040-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/by-hard-case-b040-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/by-hard-case-b040.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/by-hard-case-b040.mp4"
+  },
+  {
+   "key": "by-hard-case-b799",
+   "group": "by_hard_case",
+   "dataset": "Ego Hands’ Last Exam",
+   "title": "Small / far hands",
+   "source": "Lightwheel",
+   "reviewId": "b799",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/09_small_hands_lightwheel_b799_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/09_small_hands_lightwheel_b799_vs_egohand.mp4",
+   "description": "Small hands holding a basket: NVIDIA merges the two hands into one oversized hand; ours keeps two small hands.",
+   "scores": {
+    "grade_ours": "4.33",
+    "grade_perceptron": "1.67",
+    "grade_nvidia_egohand": "1.67",
+    "grade_dataset_labels": "3.67"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/by-hard-case-b799-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/by-hard-case-b799-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/by-hard-case-b799-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/by-hard-case-b799-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/by-hard-case-b799.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/by-hard-case-b799.mp4"
+  },
+  {
+   "key": "by-hard-case-b709",
+   "group": "by_hard_case",
+   "dataset": "Ego Hands’ Last Exam",
+   "title": "Gloves",
+   "source": "GenRobot",
+   "reviewId": "b709",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/10_gloves_genrobot_b709_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/10_gloves_genrobot_b709_vs_egohand.mp4",
+   "description": "Cut-resistant gloves: NVIDIA puts hands on the scissors and the forearm, Perceptron drops the left glove at times.",
+   "scores": {
+    "grade_ours": "4.67",
+    "grade_perceptron": "3.33",
+    "grade_nvidia_egohand": "1",
+    "grade_dataset_labels": "2.67"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/by-hard-case-b709-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/by-hard-case-b709-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/by-hard-case-b709-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/by-hard-case-b709-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/by-hard-case-b709.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/by-hard-case-b709.mp4"
+  },
+  {
+   "key": "by-hard-case-b612",
+   "group": "by_hard_case",
+   "dataset": "Ego Hands’ Last Exam",
+   "title": "Low image quality",
+   "source": "Xperience-10M",
+   "reviewId": "b612",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/11_low_quality_xperience10m_b612_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/11_low_quality_xperience10m_b612_vs_egohand.mp4",
+   "description": "Dark room: the old labels miss both hands, NVIDIA stacks both hands on top of each other.",
+   "scores": {
+    "grade_ours": "4.33",
+    "grade_perceptron": "2.67",
+    "grade_nvidia_egohand": "1.33",
+    "grade_dataset_labels": "1"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/by-hard-case-b612-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/by-hard-case-b612-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/by-hard-case-b612-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/by-hard-case-b612-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/by-hard-case-b612.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/by-hard-case-b612.mp4"
+  },
+  {
+   "key": "by-hard-case-b538",
+   "group": "by_hard_case",
+   "dataset": "Ego Hands’ Last Exam",
+   "title": "Walking",
+   "source": "Xperience-10M",
+   "reviewId": "b538",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/12_walking_xperience10m_b538_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/12_walking_xperience10m_b538_vs_egohand.mp4",
+   "description": "Walking down a corridor with the wearer's hands out of view: Perceptron marks a far person's hand, NVIDIA and the old labels draw hands on the floor; ours draws nothing.",
+   "scores": {
+    "grade_ours": "3.67",
+    "grade_perceptron": "1",
+    "grade_nvidia_egohand": "1",
+    "grade_dataset_labels": "1"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/by-hard-case-b538-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/by-hard-case-b538-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/by-hard-case-b538-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/by-hard-case-b538-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/by-hard-case-b538.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/by-hard-case-b538.mp4"
+  },
+  {
+   "key": "by-hard-case-b359",
+   "group": "by_hard_case",
+   "dataset": "Ego Hands’ Last Exam",
+   "title": "Fast head motion / blur",
+   "source": "GenRobot",
+   "reviewId": "b359",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/13_fast_head_blur_genrobot_b359_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/by_hard_case/13_fast_head_blur_genrobot_b359_vs_perceptron.mp4",
+   "description": "Fast head turn with motion blur: Perceptron draws two hands on one arm, NVIDIA draws hands off the arm.",
+   "scores": {
+    "grade_ours": "3.67",
+    "grade_perceptron": "1.67",
+    "grade_nvidia_egohand": "2",
+    "grade_dataset_labels": "2"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/by-hard-case-b359-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/by-hard-case-b359-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/by-hard-case-b359-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/by-hard-case-b359-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/by-hard-case-b359.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/by-hard-case-b359.mp4"
+  },
+  {
+   "key": "lightwheel-b368",
+   "group": "lightwheel",
+   "dataset": "Lightwheel",
+   "title": "Hand-like distractor",
+   "source": "Lightwheel",
+   "reviewId": "b368",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/lightwheel/lightwheel_b368_hand_like_distractor_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/lightwheel/lightwheel_b368_hand_like_distractor_vs_egohand.mp4",
+   "description": "Dataset labels and NVIDIA put a hand on the wearer's bare foot; ours tracks only the two real hands.",
+   "scores": {
+    "grade_ours": "4.33",
+    "grade_perceptron": "3",
+    "grade_nvidia_egohand": "1.33",
+    "grade_dataset_labels": "1.33"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/lightwheel-b368-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/lightwheel-b368-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/lightwheel-b368-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/lightwheel-b368-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/lightwheel-b368.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/lightwheel-b368.mp4"
+  },
+  {
+   "key": "lightwheel-b499",
+   "group": "lightwheel",
+   "dataset": "Lightwheel",
+   "title": "Hand hidden by object",
+   "source": "Lightwheel",
+   "reviewId": "b499",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/lightwheel/lightwheel_b499_hand_object_occlusion_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/lightwheel/lightwheel_b499_hand_object_occlusion_vs_perceptron.mp4",
+   "description": "Hands work inside a pile of clothes: Perceptron loses both hands for long stretches; ours keeps both.",
+   "scores": {
+    "grade_ours": "5",
+    "grade_perceptron": "2.33",
+    "grade_nvidia_egohand": "2.67",
+    "grade_dataset_labels": "3.33"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/lightwheel-b499-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/lightwheel-b499-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/lightwheel-b499-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/lightwheel-b499-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/lightwheel-b499.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/lightwheel-b499.mp4"
+  },
+  {
+   "key": "lightwheel-b310",
+   "group": "lightwheel",
+   "dataset": "Lightwheel",
+   "title": "No wearer hands",
+   "source": "Lightwheel",
+   "reviewId": "b310",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/lightwheel/lightwheel_b310_no_hands_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/lightwheel/lightwheel_b310_no_hands_vs_egohand.mp4",
+   "description": "No wearer hand in view: NVIDIA draws two phantom hands, Perceptron one on a cloth; ours draws nothing.",
+   "scores": {
+    "grade_ours": "4.33",
+    "grade_perceptron": "3",
+    "grade_nvidia_egohand": "1",
+    "grade_dataset_labels": "3"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/lightwheel-b310-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/lightwheel-b310-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/lightwheel-b310-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/lightwheel-b310-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/lightwheel-b310.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/lightwheel-b310.mp4"
+  },
+  {
+   "key": "lightwheel-b169",
+   "group": "lightwheel",
+   "dataset": "Lightwheel",
+   "title": "Other people's hands",
+   "source": "Lightwheel",
+   "reviewId": "b169",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/lightwheel/lightwheel_b169_bystander_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/lightwheel/lightwheel_b169_bystander_vs_perceptron.mp4",
+   "description": "Wearer's hands out of view, people at desks: Perceptron labels a bystander's hand, NVIDIA draws phantoms; ours draws nothing.",
+   "scores": {
+    "grade_ours": "4.67",
+    "grade_perceptron": "2.33",
+    "grade_nvidia_egohand": "1.33",
+    "grade_dataset_labels": "3"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/lightwheel-b169-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/lightwheel-b169-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/lightwheel-b169-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/lightwheel-b169-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/lightwheel-b169.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/lightwheel-b169.mp4"
+  },
+  {
+   "key": "lightwheel-b034",
+   "group": "lightwheel",
+   "dataset": "Lightwheel",
+   "title": "Walking",
+   "source": "Lightwheel",
+   "reviewId": "b034",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/lightwheel/lightwheel_b034_walking_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/lightwheel/lightwheel_b034_walking_vs_perceptron.mp4",
+   "description": "Walking with no hand in view: Perceptron and NVIDIA draw phantom hands on the furniture; ours draws nothing.",
+   "scores": {
+    "grade_ours": "4.33",
+    "grade_perceptron": "1",
+    "grade_nvidia_egohand": "1",
+    "grade_dataset_labels": "3.33"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/lightwheel-b034-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/lightwheel-b034-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/lightwheel-b034-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/lightwheel-b034-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/lightwheel-b034.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/lightwheel-b034.mp4"
+  },
+  {
+   "key": "lightwheel-b475",
+   "group": "lightwheel",
+   "dataset": "Lightwheel",
+   "title": "One wearer hand",
+   "source": "Lightwheel",
+   "reviewId": "b475",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/lightwheel/lightwheel_b475_one_wearer_hand_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/lightwheel/lightwheel_b475_one_wearer_hand_vs_egohand.mp4",
+   "description": "Only one wearer hand: NVIDIA adds a phantom second hand on the tools.",
+   "scores": {
+    "grade_ours": "4",
+    "grade_perceptron": "1.67",
+    "grade_nvidia_egohand": "1.67",
+    "grade_dataset_labels": "1.67"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/lightwheel-b475-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/lightwheel-b475-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/lightwheel-b475-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/lightwheel-b475-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/lightwheel-b475.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/lightwheel-b475.mp4"
+  },
+  {
+   "key": "genrobot-b714",
+   "group": "genrobot",
+   "dataset": "GenRobot",
+   "title": "Hand-like distractor (feet)",
+   "source": "GenRobot",
+   "reviewId": "b714",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/genrobot/genrobot_b714_feet_as_hands_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/genrobot/genrobot_b714_feet_as_hands_vs_egohand.mp4",
+   "description": "Perceptron, NVIDIA and the dataset labels all mark the wearer's foot (sandal) as a right hand; ours marks only the real hand.",
+   "scores": {
+    "grade_ours": "4.33",
+    "grade_perceptron": "2.33",
+    "grade_nvidia_egohand": "2.67",
+    "grade_dataset_labels": "2.67"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/genrobot-b714-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/genrobot-b714-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/genrobot-b714-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/genrobot-b714-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/genrobot-b714.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/genrobot-b714.mp4"
+  },
+  {
+   "key": "genrobot-b483",
+   "group": "genrobot",
+   "dataset": "GenRobot",
+   "title": "No wearer hands",
+   "source": "GenRobot",
+   "reviewId": "b483",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/genrobot/genrobot_b483_no_hands_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/genrobot/genrobot_b483_no_hands_vs_egohand.mp4",
+   "description": "Only forearms and legs, no hands: Perceptron and NVIDIA draw phantom hands; ours draws nothing.",
+   "scores": {
+    "grade_ours": "5",
+    "grade_perceptron": "1.33",
+    "grade_nvidia_egohand": "1",
+    "grade_dataset_labels": "3"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/genrobot-b483-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/genrobot-b483-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/genrobot-b483-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/genrobot-b483-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/genrobot-b483.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/genrobot-b483.mp4"
+  },
+  {
+   "key": "genrobot-b117",
+   "group": "genrobot",
+   "dataset": "GenRobot",
+   "title": "Other people's hands",
+   "source": "GenRobot",
+   "reviewId": "b117",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/genrobot/genrobot_b117_bystander_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/genrobot/genrobot_b117_bystander_vs_perceptron.mp4",
+   "description": "Other people in the scene: Perceptron labels a bystander's hand as the wearer's.",
+   "scores": {
+    "grade_ours": "4.67",
+    "grade_perceptron": "1.33",
+    "grade_nvidia_egohand": "1.33",
+    "grade_dataset_labels": "2"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/genrobot-b117-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/genrobot-b117-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/genrobot-b117-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/genrobot-b117-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/genrobot-b117.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/genrobot-b117.mp4"
+  },
+  {
+   "key": "genrobot-b430",
+   "group": "genrobot",
+   "dataset": "GenRobot",
+   "title": "Other people's hands",
+   "source": "GenRobot",
+   "reviewId": "b430",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/genrobot/genrobot_b430_bystander_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/genrobot/genrobot_b430_bystander_vs_perceptron.mp4",
+   "description": "Bystander nearby: Perceptron labels the bystander's hand as the wearer's.",
+   "scores": {
+    "grade_ours": "4.33",
+    "grade_perceptron": "1.33",
+    "grade_nvidia_egohand": "2.33",
+    "grade_dataset_labels": "2"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/genrobot-b430-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/genrobot-b430-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/genrobot-b430-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/genrobot-b430-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/genrobot-b430.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/genrobot-b430.mp4"
+  },
+  {
+   "key": "genrobot-b010",
+   "group": "genrobot",
+   "dataset": "GenRobot",
+   "title": "Hands cross",
+   "source": "GenRobot",
+   "reviewId": "b010",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/genrobot/genrobot_b010_crossing_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/genrobot/genrobot_b010_crossing_vs_egohand.mp4",
+   "description": "Hands cross: Perceptron adds a bystander's hand, NVIDIA puts a hand on the forearm, the dataset labels swap left and right.",
+   "scores": {
+    "grade_ours": "4.33",
+    "grade_perceptron": "1.33",
+    "grade_nvidia_egohand": "2",
+    "grade_dataset_labels": "2.33"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/genrobot-b010-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/genrobot-b010-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/genrobot-b010-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/genrobot-b010-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/genrobot-b010.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/genrobot-b010.mp4"
+  },
+  {
+   "key": "genrobot-b197",
+   "group": "genrobot",
+   "dataset": "GenRobot",
+   "title": "Hand-like distractor",
+   "source": "GenRobot",
+   "reviewId": "b197",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/genrobot/genrobot_b197_hand_like_distractor_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/genrobot/genrobot_b197_hand_like_distractor_vs_perceptron.mp4",
+   "description": "One hand at a drawer: Perceptron calls the left hand right, NVIDIA adds a phantom in the drawer, the dataset labels a look-alike.",
+   "scores": {
+    "grade_ours": "4.33",
+    "grade_perceptron": "1.33",
+    "grade_nvidia_egohand": "1.33",
+    "grade_dataset_labels": "1.67"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/genrobot-b197-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/genrobot-b197-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/genrobot-b197-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/genrobot-b197-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/genrobot-b197.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/genrobot-b197.mp4"
+  },
+  {
+   "key": "genrobot-b353",
+   "group": "genrobot",
+   "dataset": "GenRobot",
+   "title": "Hand hidden by object",
+   "source": "GenRobot",
+   "reviewId": "b353",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/genrobot/genrobot_b353_hand_object_occlusion_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/genrobot/genrobot_b353_hand_object_occlusion_vs_egohand.mp4",
+   "description": "Left hand reaches into a shelf and is hidden: Perceptron and NVIDIA draw it on the forearm; ours shows the visible hand only.",
+   "scores": {
+    "grade_ours": "4",
+    "grade_perceptron": "1.67",
+    "grade_nvidia_egohand": "1",
+    "grade_dataset_labels": "1.67"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/genrobot-b353-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/genrobot-b353-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/genrobot-b353-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/genrobot-b353-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/genrobot-b353.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/genrobot-b353.mp4"
+  },
+  {
+   "key": "genrobot-b727",
+   "group": "genrobot",
+   "dataset": "GenRobot",
+   "title": "Other people's hands",
+   "source": "GenRobot",
+   "reviewId": "b727",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/genrobot/genrobot_b727_multi_person_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/genrobot/genrobot_b727_multi_person_vs_egohand.mp4",
+   "description": "Several people around: NVIDIA labels another person's hand as the wearer's.",
+   "scores": {
+    "grade_ours": "5",
+    "grade_perceptron": "2.33",
+    "grade_nvidia_egohand": "1",
+    "grade_dataset_labels": "3"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/genrobot-b727-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/genrobot-b727-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/genrobot-b727-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/genrobot-b727-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/genrobot-b727.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/genrobot-b727.mp4"
+  },
+  {
+   "key": "xperience10m-b511",
+   "group": "xperience10m",
+   "dataset": "Xperience-10M",
+   "title": "Other people's hands",
+   "source": "Xperience-10M",
+   "reviewId": "b511",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/xperience10m/xperience10m_b511_bystander_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/xperience10m/xperience10m_b511_bystander_vs_perceptron.mp4",
+   "description": "Wearer's hands out of view, a person in front: Perceptron and the old (April) labels mark that person's hands, NVIDIA draws phantoms; ours draws nothing.",
+   "scores": {
+    "grade_ours": "4.33",
+    "grade_perceptron": "1",
+    "grade_nvidia_egohand": "1",
+    "grade_dataset_labels": "1"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/xperience10m-b511-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/xperience10m-b511-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/xperience10m-b511-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/xperience10m-b511-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/xperience10m-b511.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/xperience10m-b511.mp4"
+  },
+  {
+   "key": "xperience10m-b691",
+   "group": "xperience10m",
+   "dataset": "Xperience-10M",
+   "title": "Small / far hands",
+   "source": "Xperience-10M",
+   "reviewId": "b691",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/xperience10m/xperience10m_b691_small_hands_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/xperience10m/xperience10m_b691_small_hands_vs_perceptron.mp4",
+   "description": "Another person nearby: Perceptron, NVIDIA and the old labels mark her hand; ours marks only the wearer's hand.",
+   "scores": {
+    "grade_ours": "4.33",
+    "grade_perceptron": "1",
+    "grade_nvidia_egohand": "1",
+    "grade_dataset_labels": "1"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/xperience10m-b691-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/xperience10m-b691-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/xperience10m-b691-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/xperience10m-b691-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/xperience10m-b691.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/xperience10m-b691.mp4"
+  },
+  {
+   "key": "xperience10m-b512",
+   "group": "xperience10m",
+   "dataset": "Xperience-10M",
+   "title": "Hand-like distractor",
+   "source": "Xperience-10M",
+   "reviewId": "b512",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/xperience10m/xperience10m_b512_hand_like_distractor_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/xperience10m/xperience10m_b512_hand_like_distractor_vs_perceptron.mp4",
+   "description": "No wearer hand, a person far away: Perceptron and the old labels mark the far person's hand, NVIDIA draws phantoms on the shelf.",
+   "scores": {
+    "grade_ours": "4.67",
+    "grade_perceptron": "1.67",
+    "grade_nvidia_egohand": "1.33",
+    "grade_dataset_labels": "2"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/xperience10m-b512-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/xperience10m-b512-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/xperience10m-b512-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/xperience10m-b512-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/xperience10m-b512.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/xperience10m-b512.mp4"
+  },
+  {
+   "key": "xperience10m-b552",
+   "group": "xperience10m",
+   "dataset": "Xperience-10M",
+   "title": "No wearer hands",
+   "source": "Xperience-10M",
+   "reviewId": "b552",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/xperience10m/xperience10m_b552_no_hands_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/xperience10m/xperience10m_b552_no_hands_vs_egohand.mp4",
+   "description": "No wearer hand: NVIDIA draws a phantom pair of hands.",
+   "scores": {
+    "grade_ours": "4",
+    "grade_perceptron": "1.33",
+    "grade_nvidia_egohand": "1",
+    "grade_dataset_labels": "1.33"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/xperience10m-b552-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/xperience10m-b552-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/xperience10m-b552-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/xperience10m-b552-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/xperience10m-b552.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/xperience10m-b552.mp4"
+  },
+  {
+   "key": "xperience10m-b660",
+   "group": "xperience10m",
+   "dataset": "Xperience-10M",
+   "title": "One wearer hand",
+   "source": "Xperience-10M",
+   "reviewId": "b660",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/xperience10m/xperience10m_b660_one_wearer_hand_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/xperience10m/xperience10m_b660_one_wearer_hand_vs_perceptron.mp4",
+   "description": "One wearer hand: Perceptron and NVIDIA add a second hand on the person to the right.",
+   "scores": {
+    "grade_ours": "4",
+    "grade_perceptron": "1",
+    "grade_nvidia_egohand": "1.33",
+    "grade_dataset_labels": "1"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/xperience10m-b660-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/xperience10m-b660-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/xperience10m-b660-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/xperience10m-b660-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/xperience10m-b660.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/xperience10m-b660.mp4"
+  },
+  {
+   "key": "xperience10m-b509",
+   "group": "xperience10m",
+   "dataset": "Xperience-10M",
+   "title": "Hands cross",
+   "source": "Xperience-10M",
+   "reviewId": "b509",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/xperience10m/xperience10m_b509_crossing_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/xperience10m/xperience10m_b509_crossing_vs_egohand.mp4",
+   "description": "Hands cross: NVIDIA swaps left and right.",
+   "scores": {
+    "grade_ours": "4.67",
+    "grade_perceptron": "2.67",
+    "grade_nvidia_egohand": "1",
+    "grade_dataset_labels": "1.33"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/xperience10m-b509-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/xperience10m-b509-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/xperience10m-b509-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/xperience10m-b509-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/xperience10m-b509.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/xperience10m-b509.mp4"
+  },
+  {
+   "key": "egodex-b030",
+   "group": "egodex",
+   "dataset": "EgoDex",
+   "title": "Hands cross",
+   "source": "EgoDex",
+   "reviewId": "b030",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/egodex/egodex_b030_crossing_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/egodex/egodex_b030_crossing_vs_egohand.mp4",
+   "description": "Hands cross: Perceptron and NVIDIA swap left and right.",
+   "scores": {
+    "grade_ours": "3.67",
+    "grade_perceptron": "1.67",
+    "grade_nvidia_egohand": "1",
+    "grade_dataset_labels": "1"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/egodex-b030-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/egodex-b030-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/egodex-b030-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/egodex-b030-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/egodex-b030.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/egodex-b030.mp4"
+  },
+  {
+   "key": "egodex-b289",
+   "group": "egodex",
+   "dataset": "EgoDex",
+   "title": "Hands cross",
+   "source": "EgoDex",
+   "reviewId": "b289",
+   "grid": "assets/hand_bench_demos_1123/blind_review_wins/egodex/egodex_b289_crossing_grid.mp4",
+   "pair": "assets/hand_bench_demos_1123/blind_review_wins/egodex/egodex_b289_crossing_vs_egohand.mp4",
+   "description": "NVIDIA calls the right hand left and adds a phantom at the wrist.",
+   "scores": {
+    "grade_ours": "4.33",
+    "grade_perceptron": "2.67",
+    "grade_nvidia_egohand": "1",
+    "grade_dataset_labels": "1.67"
+   },
+   "panels": {
+    "ours": "assets/gallery/blind-panels/egodex-b289-ours.mp4",
+    "perceptron": "assets/gallery/blind-panels/egodex-b289-perceptron.mp4",
+    "egohand": "assets/gallery/blind-panels/egodex-b289-egohand.mp4",
+    "gt": "assets/gallery/blind-panels/egodex-b289-gt.mp4"
+   },
+   "gridPreview": "assets/gallery/grid-preview/egodex-b289.mp4",
+   "gridUniform": "assets/gallery/grid-uniform/egodex-b289.mp4"
+  }
+ ]
+}

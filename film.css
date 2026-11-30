@@ -1,0 +1,42 @@
+#film-orbit{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden;opacity:0;transition:opacity .7s}body.film-ready #film-orbit{opacity:1}#film-rails{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none}#film-bed{stroke:#151a13;stroke-width:112}#film-holes-outer,#film-holes-inner{stroke:#78816c;stroke-width:5;stroke-dasharray:5 14;opacity:.23}#film-frames{position:absolute;inset:0}.orbit-frame{position:absolute;left:0;top:0;pointer-events:auto;padding:0;background:#070a07;border:1px solid #87977538;border-radius:2px;overflow:hidden;will-change:transform;color:#f0f5eb;transition:border-color .2s,box-shadow .2s;cursor:pointer}.orbit-frame img,.orbit-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}.orbit-frame img{filter:saturate(.55) brightness(.55);transition:filter .35s}.orbit-frame video{opacity:0;transition:opacity .25s}.orbit-frame.is-playing video{opacity:1}.orbit-frame.active{border-color:#a6fc85;box-shadow:0 0 0 2px #a6fc8519,0 0 26px #9ebc6c18;z-index:4}.orbit-frame.active img{filter:saturate(.8) brightness(.9)}.orbit-frame:hover img,.orbit-frame:focus-visible img{filter:saturate(.8) brightness(.95)}.orbit-frame:focus-visible{outline:2px solid var(--lime);outline-offset:4px}.film-frame-id{position:absolute;left:7px;top:6px;font:8px Consolas,monospace;padding:3px 5px;background:#080c09b8;border-radius:2px;pointer-events:none;color:#dae3d1}.film-frame-open{position:absolute;right:6px;bottom:5px;font-size:12px;color:var(--lime);opacity:0;pointer-events:none}.orbit-frame.active .film-frame-open,.orbit-frame:hover .film-frame-open{opacity:1}#film-caption{position:absolute;top:60%;left:50%;transform:translateX(-50%);z-index:3;display:flex;align-items:center;flex-direction:column;gap:15px;opacity:0;transition:opacity .6s;max-width:95%}body.film-ready #film-caption{opacity:1}.film-traits{display:flex;align-items:center;justify-content:center;gap:20px;white-space:nowrap}.film-traits>span{font-size:11px;color:#5e6b57;transition:color .35s,text-shadow .35s;position:relative;padding-bottom:9px}.film-traits>span:after{content:'';position:absolute;left:50%;bottom:0;width:3px;height:3px;border-radius:50%;background:transparent;transform:translateX(-50%);transition:background .3s,box-shadow .3s}.film-traits>span.lit{color:#d7ffb1;text-shadow:0 0 16px #a6fc8570}.film-traits>span.lit:after{background:#d0ffa4;box-shadow:0 0 8px #a6fc8580}#film-current{display:flex;align-items:center;gap:12px;border:0;background:none;color:#a5b299;padding:0;font-size:11px;cursor:pointer}#film-current-number{font:9px Consolas,monospace;color:#6c7d60}#film-current-title{min-width:112px;text-align:left}.film-current-arrow{color:#bde897}.landing>header,.landing>footer{z-index:5}.hero-bottom{z-index:3}.wordmark{z-index:2}#hands-stage{z-index:2;pointer-events:none}body.film-ready .hero-bottom{top:calc(60% + 85px)!important}.x-peek{display:none!important}@media(prefers-reduced-motion:reduce){#film-orbit,#film-caption,.orbit-frame img,.film-traits>span{transition:none}}
+
+#film-caption{top:57%}body.film-ready .hero-bottom{top:calc(57% + 78px)!important}
+
+
+/* A single tilted ribbon: identical perspective for rails, sprockets and frames. */
+#film-bed{fill:url(#film-depth);stroke:none;stroke-width:0}#film-shadow{fill:#000;fill-rule:evenodd;opacity:.44;stroke:none}#film-rim-outer,#film-rim-inner{fill:none;stroke:#a2b78b;stroke-width:1;opacity:.26}#film-holes-outer,#film-holes-inner{stroke:#94a480;stroke-width:5;stroke-dasharray:4 13;stroke-linecap:round;opacity:.30}.orbit-frame{border:0;border-radius:0;box-shadow:none!important;background:#050805}.orbit-frame img{filter:saturate(.55) brightness(var(--frame-light,.6))}.film-outline{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:6;overflow:visible}.film-outline path{fill:none;stroke:#cad9b6;stroke-opacity:.27;stroke-width:1.4;stroke-linejoin:round;vector-effect:non-scaling-stroke;transition:stroke-opacity .25s,stroke .25s}.orbit-frame.active .film-outline path,.orbit-frame:hover .film-outline path,.orbit-frame:focus-visible .film-outline path{stroke:#d3ffaf;stroke-opacity:.95;stroke-width:2.4}.film-frame-id,.film-frame-open{z-index:5}.orbit-frame video{z-index:2}.orbit-frame.active img{filter:saturate(.8) brightness(.93)}
+
+/* Black-and-white photographic stock; rear arc shows the reverse of the film. */
+#film-bed-back{fill:#101010;stroke:none}#film-bed{fill:url(#film-depth)}#film-rim-outer,#film-rim-inner{stroke:#e4e4e4;stroke-width:.8;opacity:.30}#film-holes-outer,#film-holes-inner{stroke:#efefef;stroke-width:5;stroke-dasharray:5 14;stroke-linecap:butt;opacity:.60}.orbit-frame{background:#090909}.film-outline path{stroke:#fff;stroke-opacity:.30;stroke-width:1.2}.orbit-frame.active .film-outline path,.orbit-frame:hover .film-outline path,.orbit-frame:focus-visible .film-outline path{stroke:#fff;stroke-opacity:.98;stroke-width:2.2}.film-frame-id{background:#070707b8;color:#eee;left:50%;top:13px;transform:translateX(-50%)}.film-frame-open{color:#fff}.orbit-frame.back-face{background:#161616}.orbit-frame.back-face img{transform:scaleX(-1);filter:grayscale(1) brightness(.18) contrast(.65)}.orbit-frame.back-face video{opacity:0!important}.orbit-frame.back-face .film-frame-id{transform:translateX(-50%) scaleX(-1);color:#929292;background:none;opacity:.55}.orbit-frame.back-face .film-frame-open{display:none}.orbit-frame.back-face .film-outline path{stroke:#bdbdbd;stroke-opacity:.15}.orbit-frame.back-face.active .film-outline path{stroke:#fff;stroke-opacity:.45}
+
+.orbit-frame.back-face img{filter:grayscale(1) contrast(.85) brightness(.22)}.orbit-frame.back-face{background:#080808}.orbit-frame.back-face .film-frame-id{opacity:.35}#film-bed-back{fill:#090909}
+
+/* Reverse side stays readable: a subtle tonal difference, not a dark veil. */
+.orbit-frame.back-face img{filter:saturate(.42) brightness(.65) contrast(.96)}.orbit-frame.back-face{background:#101010}.orbit-frame.back-face .film-frame-id{color:#d2d2d2;opacity:.65}.orbit-frame.back-face .film-outline path{stroke-opacity:.25}
+
+.film-divider{position:absolute;left:0;top:0;width:5px;height:70px;pointer-events:none;z-index:8;background:repeating-linear-gradient(to bottom,#efefef 0 4px,transparent 4px 12px);opacity:.82}.film-divider svg{display:none}
+
+.film-divider{display:none!important}
+
+/* Caption line stays centered to its actual text width. */
+#film-current{justify-content:center;width:max-content;min-width:0;margin:0 auto}#film-current-title{min-width:0;width:max-content;text-align:center;white-space:nowrap}.film-current-arrow{display:none}
+
+/* Unified 1440x900 design canvas: every landing component scales together. */
+html,body{height:100%;overflow:hidden}
+.landing{position:fixed;left:50%;top:50%;width:1440px;height:900px;min-height:0;transform:translate(-50%,-50%) scale(var(--canvas-scale,1));transform-origin:center center}
+
+/* Back-face frames keep playing: mirrored and dimmed like the back-face poster. */
+.orbit-frame.back-face.is-playing video{opacity:1!important;transform:scaleX(-1);filter:saturate(.42) brightness(.65) contrast(.96)}
+
+/* Traits + caption sit a bit lower to clear the X. */
+#film-caption{top:calc(57% + 24px)}
+
+/* Slightly larger logo, traits and caption. */
+.brand img{width:132px}
+.film-traits>span{font-size:13px}
+#film-current{font-size:13px}
+
+/* Larger logo, traits and caption (round 2). */
+.brand img{width:156px}
+.film-traits>span{font-size:15px}
+#film-current{font-size:15px}
