@@ -12,7 +12,7 @@
     else a.addEventListener('click', e => e.preventDefault());
   });
   if (!section || !frame) return;
-  const isB1 = () => location.hash === '#blog-EHLE' || location.hash === '#blog1';
+  const isB1 = () => location.hash === '#blog-EHLE';
   if (isB1()) setTimeout(go, 300);
   addEventListener('hashchange', () => { if (isB1()) go(); });
   const fit = () => {
