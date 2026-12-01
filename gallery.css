@@ -337,3 +337,6 @@
 
 .ehle{color:#a6fc85!important}
 .hub-tag.is-lit .ehle,.gallery-filter button.selected .ehle,#release-links a:hover .ehle{color:inherit!important}
+.quad-label .gx,.bx-scores .gx,.new-media-card .gx{font-size:1.35em;margin:0 .06em}
+.bx-label .gx{font-size:1.4em;margin:0 .08em}
+.gx,.ds-x,.vt-x,.fh-x{font-family:XHandScript,cursive!important;font-weight:400!important;font-style:normal!important;color:#a6fc85!important;line-height:0;letter-spacing:0!important;text-shadow:0 0 14px rgba(166,252,133,.6)!important}.quad-label .gx,.bx-scores .gx,.new-media-card .gx,.bx-label .gx{font-size:1.45em;margin:0 .1em;vertical-align:-.08em}.quad-label .gx{font-size:1.9em}

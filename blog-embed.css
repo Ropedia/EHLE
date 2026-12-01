@@ -1,6 +1,18 @@
-/* Blog is no longer embedded. Two entry points remain: the nav "Blog" button and the green bar. */
-#blog-section{position:fixed;left:0;bottom:0;z-index:60;margin:0;background:none;pointer-events:none}
-#blog-handle{display:block;padding:0 0 28px;border:0;background:none;cursor:pointer;pointer-events:auto}
-#blog-handle span{position:relative;display:block;width:50vw;height:5px;background:var(--lime,#a6fc85);box-shadow:0 0 14px #a6fc8555;transition:background .3s,box-shadow .3s}
-#blog-handle:hover span,#blog-handle:focus-visible span{background:#a6fc85;box-shadow:0 0 20px #a6fc8588}
-#blog-handle span::after{content:"";position:absolute;right:0;bottom:0;width:72px;height:16px;background:inherit;border-radius:2px 2px 0 0;box-shadow:inherit}
+/* Blog section below the landing page. Landing stays fixed; blog slides over it. */
+html,body{height:auto!important;overflow-x:hidden!important;overflow-y:auto!important;scrollbar-width:none}
+html::-webkit-scrollbar,body::-webkit-scrollbar{display:none}
+#blog-section{position:relative;z-index:60;margin-top:100vh;background:#0b0d0b}
+#blog-handle{display:block;width:100%;padding:36px max(48px,calc((100vw - 1320px)/2)) 30px;border:0;background:#0b0d0b;cursor:pointer;text-align:left}
+#blog-handle span{display:block;width:88px;height:5px;border-radius:3px;background:var(--lime,#a6fc85);box-shadow:0 0 14px #a6fc8555;transition:width .3s,background .3s,box-shadow .3s}
+#blog-handle:hover span,#blog-handle:focus-visible span{width:132px;background:#a6fc85;box-shadow:0 0 20px #a6fc8588}
+#blog-frame{display:block;width:100%;height:100vh;border:0;background:#eef1f4}
+/* one continuous page: the landing scrolls away instead of staying fixed */
+.landing{position:absolute!important}
+#blog-section{margin-top:100vh}
+#blog-handle{padding:36px 0 30px}
+#blog-handle span{border-radius:0 3px 3px 0}
+#blog-frame{background:#0b0d0b}
+#blog-handle span,#blog-handle:hover span,#blog-handle:focus-visible span{position:relative;width:50vw;border-radius:0}
+#blog-handle span::after{content:"";position:absolute;right:0;bottom:0;width:5px;height:26px;background:inherit;border-radius:3px 3px 0 0;box-shadow:inherit}
+#blog-handle{padding-top:48px}
+#blog-handle span::after{width:72px;height:16px;bottom:0;border-radius:2px 2px 0 0}

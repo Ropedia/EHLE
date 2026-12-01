@@ -126,7 +126,7 @@
   }
 
   function dsHtml(name) {
-    return name === 'Xperience-10M' ? '<span class="ehle">Ego Hands’ Last Exam</span>' : String(name).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+    return String(name).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
   }
 
   function tagRowOf(lines) {
@@ -223,10 +223,10 @@
       const quad = document.createElement('span');
       quad.className = 'quad-labels';
       quad.setAttribute('aria-hidden', 'true');
-      [['Ropedia (ours)', 'is-ours'], ['Perceptron', ''], ['NVIDIA EgoHand', ''], ['Dataset labels', '']].forEach(([text, cls], i) => {
+      [['Ropedia<span class="gx">X</span>Hand', 'is-ours'], ['Perceptron', ''], ['NVIDIA EgoHand', ''], ['Dataset labels', '']].forEach(([text, cls], i) => {
         const tag = document.createElement('span');
         tag.className = `quad-label q${i} ${cls}`;
-        tag.textContent = text;
+        tag.innerHTML = text;
         quad.append(tag);
       });
       const quadVisual = reviewCard.querySelector('.hub-card-visual');
@@ -289,7 +289,7 @@
       card.className = 'bx-card';
       const name = document.createElement('figcaption');
       name.className = `bx-label ${labelClass || ''}`;
-      name.textContent = label;
+      name.innerHTML = label;
       const stage = document.createElement('div');
       stage.className = 'bx-stage';
       const video = document.createElement('video');
@@ -380,7 +380,7 @@
       ['Annotation', example.annotatedWeb || example.annotated, example.gtPoster || example.poster, 'is-green']
     ], 'bx-two', `<p class="bx-kicker">What to look for</p><p class="bx-lead">${descriptions[category.id] || ''}</p>
       <dl class="bx-meta"><dt>GT annotations</dt><dd>Boxes, left/right, ownership, visibility and 21-joint hand keypoints.</dd>
-      <dt>Source</dt><dd>${dsHtml(example.source)}</dd>
+      <dt>Source</dt><dd>${(example.source === 'Xperience-10M' || example.source === 'Ropedia internal (gen2v2)') ? '<span class="ehle">Ego Hands’ Last Exam</span>' : dsHtml(example.source)}</dd>
       <dt>Clip</dt><dd>101 frames · 20 fps · 5 s hard moment</dd></dl>`);
   }
 
@@ -392,10 +392,10 @@
     const sc = entry.scores || {};
     const row = (name, key, cls = '') => sc[key] ? `<li class="${cls}"><span>${name}</span><b>${Number(sc[key]).toFixed(2)}</b></li>` : '';
     const sideHtml = `<p class="bx-kicker">What to look for</p><p class="bx-lead">${entry.description || ''}</p>
-      <p class="bx-kicker">Blind review score <small>(1–5, 3 graders)</small></p><ul class="bx-scores">${row('Ropedia (ours)', 'grade_ours', 'is-ours')}${row('Perceptron', 'grade_perceptron')}${row('NVIDIA EgoHand', 'grade_nvidia_egohand')}${row('Dataset labels', 'grade_dataset_labels')}</ul>
+      <p class="bx-kicker">Blind review score <small>(1–5, 3 graders)</small></p><ul class="bx-scores">${row('Ropedia<span class="gx">X</span>Hand', 'grade_ours', 'is-ours')}${row('Perceptron', 'grade_perceptron')}${row('NVIDIA EgoHand', 'grade_nvidia_egohand')}${row('Dataset labels', 'grade_dataset_labels')}</ul>
       <dl class="bx-meta"><dt>Dataset</dt><dd>${dsHtml(entry.source || entry.dataset)}</dd></dl>`;
     detailShell(host, `${entry.title}`, `${dsHtml(entry.source || entry.dataset)}`, [
-      ['Ropedia (ours)', panels.ours, '', 'is-green'],
+      ['Ropedia<span class="gx">X</span>Hand', panels.ours, '', 'is-green'],
       ['Perceptron', panels.perceptron],
       ['NVIDIA EgoHand', panels.egohand],
       ['Dataset labels', panels.gt]

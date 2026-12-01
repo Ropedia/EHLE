@@ -10,7 +10,7 @@
   {
    "key": "by-hard-case-b483",
    "group": "by_hard_case",
-   "dataset": "Ego Hands’ Last Exam",
+   "dataset": "Xperience-10M",
    "title": "No wearer hands",
    "source": "GenRobot",
    "reviewId": "b483",
@@ -35,7 +35,7 @@
   {
    "key": "by-hard-case-b660",
    "group": "by_hard_case",
-   "dataset": "Ego Hands’ Last Exam",
+   "dataset": "Xperience-10M",
    "title": "One wearer hand",
    "source": "Xperience-10M",
    "reviewId": "b660",
@@ -60,7 +60,7 @@
   {
    "key": "by-hard-case-b511",
    "group": "by_hard_case",
-   "dataset": "Ego Hands’ Last Exam",
+   "dataset": "Xperience-10M",
    "title": "Other people's hands",
    "source": "Xperience-10M",
    "reviewId": "b511",
@@ -85,7 +85,7 @@
   {
    "key": "by-hard-case-b714",
    "group": "by_hard_case",
-   "dataset": "Ego Hands’ Last Exam",
+   "dataset": "Xperience-10M",
    "title": "Hand-like distractor",
    "source": "GenRobot",
    "reviewId": "b714",
@@ -110,7 +110,7 @@
   {
    "key": "by-hard-case-b317",
    "group": "by_hard_case",
-   "dataset": "Ego Hands’ Last Exam",
+   "dataset": "Xperience-10M",
    "title": "Hands cross",
    "source": "GenRobot",
    "reviewId": "b317",
@@ -135,7 +135,7 @@
   {
    "key": "by-hard-case-b707",
    "group": "by_hard_case",
-   "dataset": "Ego Hands’ Last Exam",
+   "dataset": "Xperience-10M",
    "title": "Hands overlap",
    "source": "Xperience-10M",
    "reviewId": "b707",
@@ -160,7 +160,7 @@
   {
    "key": "by-hard-case-b499",
    "group": "by_hard_case",
-   "dataset": "Ego Hands’ Last Exam",
+   "dataset": "Xperience-10M",
    "title": "Hand hidden by object",
    "source": "Lightwheel",
    "reviewId": "b499",
@@ -185,7 +185,7 @@
   {
    "key": "by-hard-case-b040",
    "group": "by_hard_case",
-   "dataset": "Ego Hands’ Last Exam",
+   "dataset": "Xperience-10M",
    "title": "Hand at picture edge",
    "source": "GenRobot",
    "reviewId": "b040",
@@ -210,7 +210,7 @@
   {
    "key": "by-hard-case-b799",
    "group": "by_hard_case",
-   "dataset": "Ego Hands’ Last Exam",
+   "dataset": "Xperience-10M",
    "title": "Small / far hands",
    "source": "Lightwheel",
    "reviewId": "b799",
@@ -235,7 +235,7 @@
   {
    "key": "by-hard-case-b709",
    "group": "by_hard_case",
-   "dataset": "Ego Hands’ Last Exam",
+   "dataset": "Xperience-10M",
    "title": "Gloves",
    "source": "GenRobot",
    "reviewId": "b709",
@@ -260,7 +260,7 @@
   {
    "key": "by-hard-case-b612",
    "group": "by_hard_case",
-   "dataset": "Ego Hands’ Last Exam",
+   "dataset": "Xperience-10M",
    "title": "Low image quality",
    "source": "Xperience-10M",
    "reviewId": "b612",
@@ -285,7 +285,7 @@
   {
    "key": "by-hard-case-b538",
    "group": "by_hard_case",
-   "dataset": "Ego Hands’ Last Exam",
+   "dataset": "Xperience-10M",
    "title": "Walking",
    "source": "Xperience-10M",
    "reviewId": "b538",
@@ -310,7 +310,7 @@
   {
    "key": "by-hard-case-b359",
    "group": "by_hard_case",
-   "dataset": "Ego Hands’ Last Exam",
+   "dataset": "Xperience-10M",
    "title": "Fast head motion / blur",
    "source": "GenRobot",
    "reviewId": "b359",
