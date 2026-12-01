@@ -223,7 +223,7 @@
       const quad = document.createElement('span');
       quad.className = 'quad-labels';
       quad.setAttribute('aria-hidden', 'true');
-      [['Ropedia<span class="gx">X</span>Hand', 'is-ours'], ['Perceptron', ''], ['NVIDIA EgoHand', ''], ['Dataset labels', '']].forEach(([text, cls], i) => {
+      [['Ropedia<span class="gx">X</span>Hand', 'is-ours'], ['Perceptron', ''], ['NVIDIA EgoHand', ''], [dsHtml(entry.source || entry.dataset), '']].forEach(([text, cls], i) => {
         const tag = document.createElement('span');
         tag.className = `quad-label q${i} ${cls}`;
         tag.innerHTML = text;
@@ -392,13 +392,13 @@
     const sc = entry.scores || {};
     const row = (name, key, cls = '') => sc[key] ? `<li class="${cls}"><span>${name}</span><b>${Number(sc[key]).toFixed(2)}</b></li>` : '';
     const sideHtml = `<p class="bx-kicker">What to look for</p><p class="bx-lead">${entry.description || ''}</p>
-      <p class="bx-kicker">Blind review score <small>(1–5, 3 graders)</small></p><ul class="bx-scores">${row('Ropedia<span class="gx">X</span>Hand', 'grade_ours', 'is-ours')}${row('Perceptron', 'grade_perceptron')}${row('NVIDIA EgoHand', 'grade_nvidia_egohand')}${row('Dataset labels', 'grade_dataset_labels')}</ul>
+      <p class="bx-kicker">Blind review score <small>(1–5, 3 graders)</small></p><ul class="bx-scores">${row('Ropedia<span class="gx">X</span>Hand', 'grade_ours', 'is-ours')}${row('Perceptron', 'grade_perceptron')}${row('NVIDIA EgoHand', 'grade_nvidia_egohand')}${row(dsHtml(entry.source || entry.dataset), 'grade_dataset_labels')}</ul>
       <dl class="bx-meta"><dt>Dataset</dt><dd>${dsHtml(entry.source || entry.dataset)}</dd></dl>`;
     detailShell(host, `${entry.title}`, `${dsHtml(entry.source || entry.dataset)}`, [
       ['Ropedia<span class="gx">X</span>Hand', panels.ours, '', 'is-green'],
       ['Perceptron', panels.perceptron],
       ['NVIDIA EgoHand', panels.egohand],
-      ['Dataset labels', panels.gt]
+      [dsHtml(entry.source || entry.dataset), panels.gt]
     ], 'bx-four', sideHtml);
   }
 
