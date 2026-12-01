@@ -2179,7 +2179,7 @@ nav.toc a.on::after{content:"";position:absolute;left:-1px;top:4px;bottom:4px;wi
       const [c, mk, dash, ours] = S[n], wt = ours ? 700 : 400, sw = ours ? 3.2 : 2;
       o += `<line x1="${xl}" y1="${Y(a)}" x2="${xr}" y2="${Y(b)}" stroke="${c}" stroke-width="${sw}" stroke-dasharray="${dash}"/>` + mark(mk, xl, Y(a), c) + mark(mk, xr, Y(b), c);
       o += `<text x="${xl - 12}" y="${ly[i] + 4}" text-anchor="end" ${F} font-size="12" font-weight="${wt}" fill="var(--ink)">${f1(a)}</text>`;
-      o += `<text x="${xr + 12}" y="${ry[i] + 4}" ${F} font-size="12.5" font-weight="${wt}" fill="var(--ink)">${f1(b)}  ${n}</text>`;
+      o += `<text x="${xr + 12}" y="${ry[i] + 4}" ${F} font-size="12.5" font-weight="${wt}" fill="var(--ink)">${f1(b)}  <tspan fill="${c}">${n}</tspan></text>`;
     });
     host.innerHTML = `<svg class="figsvg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${v.left} versus Ego Hands’ Last Exam: scores on the public benchmark span ${(Math.max(...L) - Math.min(...L)).toFixed(1)} points; on Ego Hands’ Last Exam they span ${(Math.max(...R) - Math.min(...R)).toFixed(1)} points">${o}</svg>`;
     sub.textContent = v.sub;
