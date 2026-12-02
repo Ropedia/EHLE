@@ -1,3 +1,7 @@
+
+
+
+
 <h1 align="center">Ego Hands' Last Exam</h1>
 
 <p align="center">
@@ -22,6 +26,8 @@
 
 <!-- Demo video: drag demo.mp4 into GitHub's README editor and put the resulting
      https://github.com/user-attachments/assets/... link on its own line here. -->
+
+https://github.com/user-attachments/assets/2bd5836e-fd38-4c5d-9cae-5cd8f39e0a96
 
 ## Release
 
