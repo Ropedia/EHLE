@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ehle"
+version = "1.0.0"
+description = "Evaluation code for EHLE (Ego Hands' Last Exam): full-frame egocentric hand detection, ownership and consistency"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.21", "scipy>=1.7"]
+
+[project.optional-dependencies]
+download = ["huggingface_hub>=0.23"]
+viz = ["opencv-python>=4.5"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+ehle-evaluate = "ehle.evaluate:main"
+ehle-report = "ehle.report:main"
+ehle-validate = "ehle.validate:main"
+ehle-download = "ehle.download:main"
+
+[tool.setuptools]
+packages = ["ehle"]

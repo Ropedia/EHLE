@@ -1,0 +1,9 @@
+{
+ "name": "My system",
+ "version": "v1.0 (commit abc1234)",
+ "views": ["left"],
+ "context": "single frame",
+ "score_threshold": 0.5,
+ "box_source": "detector box",
+ "outputs": {"score": true, "side": true, "owner": "none", "track_id": false, "kp2d": false}
+}
