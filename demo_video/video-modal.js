@@ -11,5 +11,5 @@
   m.addEventListener('click',function(e){if(e.target===m)close();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('open'))close();});
   var b=document.getElementById('release-video');
-  if(b)b.addEventListener('click',function(){if(!v.src)v.src='demo_video/ropedia_xhand_bench_demo.mp4';m.classList.add('open');v.play().catch(function(){});});
+  if(b)b.addEventListener('click',function(){if(!v.src)v.src='demo_video/ropedia_xhand_bench_demo.mp4?v=adcd21d9';m.classList.add('open');v.play().catch(function(){});});
 })();
