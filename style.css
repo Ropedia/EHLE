@@ -62,3 +62,6 @@ body:not([data-ready="true"]):not(.render-fallback) .accessible-x{position:stati
 @keyframes ehleR{0%,70%{background-position:-60% 0,0 0}100%{background-position:160% 0,0 0}}
 @media(prefers-reduced-motion:reduce){.ehle-sub{animation:none}}
 .ehle-sub{background:linear-gradient(100deg,transparent 0,#a6fc85 30%,#fff 50%,#a6fc85 70%,transparent 100%) -40% 0/30% 100% no-repeat,linear-gradient(#b4bbaf,#b4bbaf);-webkit-background-clip:text;background-clip:text}
+#release-links a[data-blog="2"]{width:auto;padding:0 16px}
+#release-links .blog2-label{display:flex;flex-direction:column;align-items:flex-start;line-height:1.15}
+#release-links .blog2-label small{font-size:10px;opacity:.6;letter-spacing:.04em}
