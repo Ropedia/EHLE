@@ -2,7 +2,7 @@
 
 <h1>Ego Hands' Last Exam (EHLE)</h1>
 
-<strong>Ropedia Algorithm Team</strong><br>
+<strong>Ropedia Research Team</strong><br>
 <a href="https://ropedia.github.io/EHLE"><img src="https://img.shields.io/badge/Project_Page-EHLE-2ea44f" alt="Project Page"></a>
 <a href="./demo.mp4"><img src="https://img.shields.io/badge/Video-MP4-e53935?logo=youtube&amp;logoColor=white" alt="Demo video"></a>
 <a href="https://huggingface.co/datasets/ropedia-ai/EHLE"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging_Face-Dataset-yellow" alt="EHLE dataset on Hugging Face"></a>
