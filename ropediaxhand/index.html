@@ -2331,5 +2331,29 @@ const sync=v=>{const w=v.parentElement;if(!w||v.closest(".composite,.failfig")||
 if(g&&!q){q=document.createElement("div");q.className="xq";N.forEach(([t,c],i)=>{const e=document.createElement("span");e.className="xq-l xq"+i+" "+c;e.innerHTML=t;q.append(e)});w.append(q)}
 if(q){q.hidden=!g;const W=v.videoWidth,H=v.videoHeight,cw=v.clientWidth,ch=v.clientHeight;if(W&&H&&cw&&ch){const k=Math.min(cw/W,ch/H),w=W*k,h=H*k;Object.assign(q.style,{left:(v.offsetLeft+(cw-w)/2)+"px",top:(v.offsetTop+(ch-h)/2)+"px",width:w+"px",height:h+"px",right:"auto",bottom:"auto"})}}};addEventListener("resize",()=>document.querySelectorAll("video").forEach(sync));
 const all=()=>document.querySelectorAll("video").forEach(v=>{sync(v);if(!v.__xq){v.__xq=1;v.addEventListener("loadedmetadata",()=>sync(v));new MutationObserver(()=>sync(v)).observe(v,{attributes:true,attributeFilter:["src"]})}});
-all();setTimeout(all,1000);})();</script><style id="xh-width">:root{--xw:min(1040px,calc(100vw - 48px))}.col,header.masthead,footer.src,.wide,figure.fig,figure.fig.wide,.resultchart>svg,.review,figure.fig figcaption,figcaption{max-width:var(--xw)!important;margin-left:auto!important;margin-right:auto!important}figure.fig,figure.fig.wide,.review{width:var(--xw)!important;box-sizing:border-box}</style><style id="xh-grader">#g-panels video{max-height:none!important;aspect-ratio:16/9;object-fit:cover!important;width:100%}</style><style id="xh-xunify">.xh-x,.xh-x-inline{font-family:XHandScript,cursive!important;font-weight:400!important;font-style:normal!important;color:#a6fc85!important;line-height:0;letter-spacing:0!important;text-shadow:0 0 14px rgba(166,252,133,.6)!important}.xq-l .xh-x{font-size:2em;margin:0 .1em;vertical-align:-.08em}</style><style id="xh-toc-left">.toc{left:max(16px,calc(50vw - 800px))!important}</style></body>
+all();setTimeout(all,1000);})();</script><style id="xh-width">:root{--xw:min(1040px,calc(100vw - 48px))}.col,header.masthead,footer.src,.wide,figure.fig,figure.fig.wide,.resultchart>svg,.review,figure.fig figcaption,figcaption{max-width:var(--xw)!important;margin-left:auto!important;margin-right:auto!important}figure.fig,figure.fig.wide,.review{width:var(--xw)!important;box-sizing:border-box}</style><style id="xh-grader">#g-panels video{max-height:none!important;aspect-ratio:16/9;object-fit:cover!important;width:100%}</style><style id="xh-xunify">.xh-x,.xh-x-inline{font-family:XHandScript,cursive!important;font-weight:400!important;font-style:normal!important;color:#a6fc85!important;line-height:0;letter-spacing:0!important;text-shadow:0 0 14px rgba(166,252,133,.6)!important}.xq-l .xh-x{font-size:2em;margin:0 .1em;vertical-align:-.08em}</style><style id="xh-toc-left">.toc{left:max(16px,calc(50vw - 800px))!important}@media (min-width:1280px){.toc{display:block!important}}@media (min-width:1280px) and (max-width:1679px){:root{--xw:min(1040px,calc(100vw - 496px))}}</style><script id="xh-toc-follow">
+/* Embedded in the project page, the blog's frame is as tall as the blog, so a fixed contents list would stay at the top.
+   Pin it to the part of the frame the reader can see, and mark the current section from the page's scroll. */
+(() => {
+  const fe = window.frameElement; let P = null;
+  try { P = fe && window.parent; if (P) P.document; } catch (e) { P = null; }
+  if (!fe || !P) return;
+  const TOP = 112;
+  const place = () => {
+    const nav = document.querySelector("nav.toc"); if (!nav || getComputedStyle(nav).display === "none") return;
+    const r = fe.getBoundingClientRect(), vh = P.innerHeight;
+    const maxTop = Math.max(TOP, document.documentElement.scrollHeight - nav.offsetHeight - 40);
+    nav.style.position = "absolute";
+    nav.style.top = Math.min(maxTop, Math.max(TOP, TOP - r.top)) + "px";
+    nav.style.maxHeight = Math.max(200, vh - 150) + "px";
+    let cur = null;
+    document.querySelectorAll("main h2[id], main h3[id]").forEach(h => { if (h.textContent.trim() && h.getBoundingClientRect().top + r.top < 140) cur = h.id; });
+    nav.querySelectorAll("a").forEach(a => a.classList.toggle("on", !!cur && a.getAttribute("href") === "#" + cur));
+  };
+  P.addEventListener("scroll", place, { passive: true });
+  P.addEventListener("resize", place);
+  addEventListener("load", place);
+  [300, 1000, 2500].forEach(t => setTimeout(place, t));
+})();
+</script></body>
 </html>
