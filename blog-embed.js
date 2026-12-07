@@ -2,19 +2,21 @@
   const section = document.getElementById('blog-section');
   const frame = document.getElementById('blog-frame');
   const handle = document.getElementById('blog-handle');
-  const BLOG_URLS = { 2: 'ropediaxhand/' };  // Blog Ⅱ external link (Blog Ⅰ = embedded blog)
-  const go = e => { if (e) { e.preventDefault(); if (location.hash !== '#blog-EHLE') history.replaceState(null, '', '#blog-EHLE'); } section && section.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
-  handle && handle.addEventListener('click', go);
+  // Both blogs open in the same embedded section, one at a time: #blog-EHLE and #blog-RopediaXHand
+  const BLOGS = { 'blog-EHLE': ['blog/index.html', 'Ego Hands’ Last Exam blog'], 'blog-RopediaXHand': ['ropediaxhand/index.html', 'RopediaXHand blog'] };
+  const KEY = { 1: 'blog-EHLE', 2: 'blog-RopediaXHand' };
+  const hashId = () => location.hash.slice(1);
+  const show = id => { const b = BLOGS[id]; if (!b || !frame) return; if (frame.getAttribute('src') !== b[0]) { frame.setAttribute('src', b[0]); frame.title = b[1]; } };
+  const open = (id, e) => { if (e) { e.preventDefault(); if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id); } show(id); section && section.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+  handle && handle.addEventListener('click', e => open(BLOGS[hashId()] ? hashId() : 'blog-EHLE', e));
   document.querySelectorAll('#release-links a[data-blog]').forEach(a => {
-    if (a.dataset.blog === '1' && section) { a.href = '#blog-EHLE'; a.classList.remove('empty-link'); a.addEventListener('click', go); return; }
-    const url = BLOG_URLS[a.dataset.blog];
-    if (url) { a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.classList.remove('empty-link'); }
-    else a.addEventListener('click', e => e.preventDefault());
+    const id = KEY[a.dataset.blog];
+    if (!id || !section) { a.addEventListener('click', e => e.preventDefault()); return; }
+    a.href = '#' + id; a.removeAttribute('target'); a.classList.remove('empty-link'); a.addEventListener('click', e => open(id, e));
   });
   if (!section || !frame) return;
-  const isB1 = () => location.hash === '#blog-EHLE';
-  if (isB1()) setTimeout(go, 300);
-  addEventListener('hashchange', () => { if (isB1()) go(); });
+  if (BLOGS[hashId()]) { show(hashId()); setTimeout(() => open(hashId()), 300); }
+  addEventListener('hashchange', () => { if (BLOGS[hashId()]) open(hashId()); });
   const fit = () => {
     try {
       const doc = frame.contentDocument;
