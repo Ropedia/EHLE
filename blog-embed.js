@@ -2,7 +2,7 @@
   const section = document.getElementById('blog-section');
   const frame = document.getElementById('blog-frame');
   const handle = document.getElementById('blog-handle');
-  const BLOG_URLS = { 2: '' };  // Blog Ⅱ external link (Blog Ⅰ = embedded blog)
+  const BLOG_URLS = { 2: 'ropediaxhand/' };  // Blog Ⅱ external link (Blog Ⅰ = embedded blog)
   const go = e => { if (e) { e.preventDefault(); if (location.hash !== '#blog-EHLE') history.replaceState(null, '', '#blog-EHLE'); } section && section.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
   handle && handle.addEventListener('click', go);
   document.querySelectorAll('#release-links a[data-blog]').forEach(a => {
