@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8" data-xh="1">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" data-xh="1">
@@ -811,11 +811,45 @@ svg.figsvg { display: block; width: 100%; height: auto; margin-top: 0.6rem; }
 .vid .paneltag { position: absolute; z-index: 3; box-sizing: border-box; background: #1f1f1f; color: #ffffff; font-family: "DejaVu Sans", Verdana, "Helvetica Neue", Arial, sans-serif; font-weight: 700; white-space: nowrap; pointer-events: none; }
 .masthead h1.longtitle { font-size: clamp(2rem, 1.1rem + 2.4vw, 2.85rem); line-height: 1.12; letter-spacing: -0.01em; max-width: 46rem; }
 </style>
+<style id="xh-brand-toc">
+.xh-brand{position:absolute;top:1.6rem;left:max(1.2rem,calc(50vw - 42.75rem));display:flex;align-items:center;gap:.7rem;z-index:6;text-decoration:none}
+.xh-brand img{height:22px;display:block;filter:brightness(0) saturate(100%) invert(88%) sepia(28%) saturate(750%) hue-rotate(47deg) brightness(106%) contrast(98%)}
+.xh-brand span{font:500 .68rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.22em;text-transform:uppercase;color:#7f847c;padding-left:.7rem;border-left:1px solid #ffffff22}
+.toc{padding:1rem .2rem 1rem 0;counter-reset:tocn;width:12.5rem!important;left:max(1.2rem,calc(50vw - 46rem))!important}
+@media(max-width:1679px){.toc{display:none!important}}
+.xh-brand{left:max(16px,calc(50vw - 800px))!important}
+.toc .toch{font:600 .66rem/1 ui-monospace,SFMono-Regular,Menlo,monospace!important;letter-spacing:.28em!important;color:#a6fc85!important;margin:0 0 1.1rem!important;display:flex;align-items:center;gap:.6rem}
+.toc .toch::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,#a6fc8566,transparent)}
+.toc a{position:relative;border-left:1px solid #ffffff14!important;padding:.42rem 0 .42rem 1.05rem!important;color:#8a9085!important;transition:color .2s,background .2s,padding .2s;border-radius:0 6px 6px 0}
+.toc a:not(.sub){counter-increment:tocn}
+.toc a:not(.sub)::before{content:counter(tocn,decimal-leading-zero);font:500 .62rem/1 ui-monospace,Menlo,monospace;color:#5b6157;margin-right:.6rem;letter-spacing:.05em}
+.toc a.sub{padding-left:2.55rem!important;font-size:.74rem;color:#6f756b!important}
+.toc a:hover{color:#eceee8!important;background:linear-gradient(90deg,#ffffff08,transparent)}
+.toc a.on{color:#a6fc85!important;font-weight:600;background:linear-gradient(90deg,#a6fc8514,transparent)}
+.toc a.on::after{content:"";position:absolute;left:-1px;top:20%;bottom:20%;width:2px;background:#a6fc85;box-shadow:0 0 10px #a6fc85}
+.toc a.on::before{color:#a6fc85}
+</style>
+<style id="xh-toc2">
+.toc,.toc *{font-family:var(--sans),"Helvetica Neue",Arial,sans-serif!important}
+.toc .toch{font-size:.66rem!important;font-weight:600!important;letter-spacing:.22em!important;color:#6f756b!important;margin:0 0 .9rem!important}
+.toc .toch::after{display:none}
+.toc a{border-left:1px solid #ffffff12!important;padding:.38rem 0 .38rem 1rem!important;background:none!important;border-radius:0!important;font-size:.84rem;font-weight:400!important;color:#80867c!important;outline:none!important;transition:color .2s}
+.toc a:focus-visible{color:#eceee8!important}
+.toc a:not(.sub)::before{font-size:.68rem!important;font-variant-numeric:tabular-nums;color:#4d5249!important;margin-right:.7rem!important;letter-spacing:0!important}
+.toc a.sub{padding-left:2.45rem!important;font-size:.76rem!important;color:#646a60!important}
+.toc a:hover{color:#dfe3da!important}
+.toc a.on{color:#eceee8!important;font-weight:500!important}
+.toc a.on::before{color:#a6fc85!important}
+.toc a.on::after{left:-1px;top:0;bottom:0;width:1px;box-shadow:0 0 8px #a6fc85aa}
+</style>
+<style id="xh-v3">header.masthead h1{max-width:none!important}#hero .vid,#hero-wrap{width:100%!important;max-width:none!important;aspect-ratio:auto!important;height:auto!important}#hero-wrap video{width:100%!important;height:auto!important;max-height:none!important;object-fit:contain}</style>
+<style id="xh-failfit">.failfig .crop{aspect-ratio:16/9!important;width:100%}.failfig .crop img{width:100%!important;height:100%!important;max-width:none;object-fit:cover;margin:0!important}</style>
 </head>
 <body>
 
 
 <div class="page">
+<a class="xh-brand" href="../"><img src="../assets/ropedia.svg" alt="Ropedia"></a>
 <header class="masthead">
   <h1 data-edit="k1" class="longtitle">RopediaXHand: A Robust 3D Hand‑Annotation Pipeline for Egocentric Video</h1>
   <p class="byline" data-edit="k9">December 2, 2026</p>
@@ -2277,5 +2311,24 @@ document.addEventListener("click", e => { if (editing() && e.target.closest && e
 })();
 </script>
 
-</body>
+<style id="xhand-embed">
+.masthead .sub{max-width:none!important;white-space:nowrap}.strip .card span .xh-x{font-size:1.25em}.xq{position:absolute;inset:0;pointer-events:none}.vid.focus .xq{display:none}.xq-l{position:absolute;padding:3px 7px;border-radius:4px;background:#0b0d0bee;color:#f1f4ef;font:600 12px/1.2 Arial,Helvetica,sans-serif;white-space:nowrap}.xq-l.is-ours{color:#a6fc85}.xq0{left:1.2%;top:1.8%}.xq1{left:51.2%;top:1.8%}.xq2{left:1.2%;top:51.8%}.xq3{left:51.2%;top:51.8%}.strip{gap:1rem}.strip{justify-content:center}.strip .card{flex:0 0 12rem;width:12rem}@media (max-width:760px){.strip{justify-content:flex-start}.strip .card{flex-basis:8.5rem;width:8.5rem}}.xh-x-inline{font-size:1.25em;margin:0 .1em;vertical-align:-.04em;text-shadow:0 0 10px rgba(166,252,133,.45)}@font-face{font-family:XHandScript;src:url(../assets/fonts/nothingyoucoulddo/NothingYouCouldDo.ttf);font-display:swap}
+:root{--serif:Arial,Helvetica,sans-serif;--sans:Arial,Helvetica,sans-serif;--heat:200,248,163}
+body{font-size:1.06rem;line-height:1.7;color:#d6ddd2}
+.masthead h1,h2,h3,.fighead h3{font-family:Arial,Helvetica,sans-serif;font-stretch:normal;color:#fff}
+.masthead h1{font-weight:400;letter-spacing:-.04em;line-height:1.05}
+h2{font-weight:400;font-size:2.1rem;letter-spacing:-.03em}
+h3,.fighead h3{font-weight:600}
+.masthead .sub{font-stretch:normal;color:#b9c3b2}
+.masthead .byline,footer.src{font-family:Consolas,monospace;letter-spacing:.3px;color:#8e9a87}
+.xh-x{font-family:XHandScript,cursive;color:#a6fc85;font-size:1.3em;line-height:0;margin:0 .14em;font-weight:400;letter-spacing:0;text-shadow:0 0 18px rgba(166,252,133,.5)}
+a{color:#a6fc85}a:hover{color:#a6fc85}
+#tip{background:#1c1e1c!important;color:#eef2ec!important;border:1px solid #a6fc8555}#tip b{color:#a6fc85!important}
+.dg-frame,[style*="#0b0d0b"]{background:#0b0d0b}
+:root[data-theme="dark"]{--bg:#0b0d0b;--surface:#151815;--surface-2:#1c1e1c;--rule:#2a2e2a;--ink:#eef2ec;--muted:#9aa595;--brand:#a6fc85;--brand-soft:#22301b;--s-rope:#a6fc85;--s-ref:#eef2ec;--scene-1:#2a2e2a;--scene-2:#363b36;--scene-3:#454b45}html,body{background:#0b0d0b!important}.draftbar{display:none!important}.col,header.masthead,footer.src{max-width:min(1320px,calc(100vw - 96px))}.wide,figure.fig.wide,.resultchart>svg{max-width:min(1320px,calc(100vw - 96px))}.review{max-width:min(1320px,calc(100vw - 96px))}</style><script id="xhand-quad">(()=>{const N=[['Ropedia<span class="xh-x xh-x-inline">X</span>Hand',"is-ours"],["Perceptron",""],["NVIDIA EgoHand",""],["Dataset labels",""]];
+const sync=v=>{const w=v.parentElement;if(!w||v.closest(".composite,.failfig")||w.closest(".composite,.failfig"))return;const g=/_grid\.mp4/.test(v.currentSrc||v.src||"");let q=w.querySelector(":scope>.xq");
+if(g&&!q){q=document.createElement("div");q.className="xq";N.forEach(([t,c],i)=>{const e=document.createElement("span");e.className="xq-l xq"+i+" "+c;e.innerHTML=t;q.append(e)});w.append(q)}
+if(q){q.hidden=!g;const W=v.videoWidth,H=v.videoHeight,cw=v.clientWidth,ch=v.clientHeight;if(W&&H&&cw&&ch){const k=Math.min(cw/W,ch/H),w=W*k,h=H*k;Object.assign(q.style,{left:(v.offsetLeft+(cw-w)/2)+"px",top:(v.offsetTop+(ch-h)/2)+"px",width:w+"px",height:h+"px",right:"auto",bottom:"auto"})}}};addEventListener("resize",()=>document.querySelectorAll("video").forEach(sync));
+const all=()=>document.querySelectorAll("video").forEach(v=>{sync(v);if(!v.__xq){v.__xq=1;v.addEventListener("loadedmetadata",()=>sync(v));new MutationObserver(()=>sync(v)).observe(v,{attributes:true,attributeFilter:["src"]})}});
+all();setTimeout(all,1000);})();</script><style id="xh-width">:root{--xw:min(1040px,calc(100vw - 48px))}.col,header.masthead,footer.src,.wide,figure.fig,figure.fig.wide,.resultchart>svg,.review,figure.fig figcaption,figcaption{max-width:var(--xw)!important;margin-left:auto!important;margin-right:auto!important}figure.fig,figure.fig.wide,.review{width:var(--xw)!important;box-sizing:border-box}</style><style id="xh-grader">#g-panels video{max-height:none!important;aspect-ratio:16/9;object-fit:cover!important;width:100%}</style><style id="xh-xunify">.xh-x,.xh-x-inline{font-family:XHandScript,cursive!important;font-weight:400!important;font-style:normal!important;color:#a6fc85!important;line-height:0;letter-spacing:0!important;text-shadow:0 0 14px rgba(166,252,133,.6)!important}.xq-l .xh-x{font-size:2em;margin:0 .1em;vertical-align:-.08em}</style></body>
 </html>
